@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "source_type": "supplied_ep_lyric_book",
+  "import_date": "2026-10-27",
+  "title": "FOUR TAPS: THE RIGHT TO STAND",
+  "release_type": "EP",
+  "creative_voices": "Daniel & Luna Fourtaps",
+  "collective_artist": "The RRGM Collective / The Static Orchestra",
+  "original_uploaded_name": "Four_Taps_The_Right_to_Stand_EP(1).md",
+  "source_file": "catalog_sources/four_taps_right_to_stand/Four_Taps_The_Right_to_Stand_EP.md",
+  "source_bytes": 21775,
+  "source_sha256": "0800139e567434dc01121393e42a6e72b96e3199907c045a1ee279812980a9d9",
+  "supplied_count": 4,
+  "published_count": 4,
+  "prior_catalog_count": 194,
+  "resulting_catalog_count": 198,
+  "version_policy": "These are the latest four versions in the supplied EP source. The different earlier Crownless Cut lyric titled THE HOUR IS NOT MINE remains a separate entry with unchanged text, metadata, and URL.",
+  "text_policy": "Complete supplied Markdown and individual track slices are archived byte for byte. Each displayed lyric is exactly its supplied fenced text, with section cues and capitalization unchanged. Production styles remain separate fields. No missing lines are reconstructed.",
+  "epistemic_policy": "Fixed RRGM domains and claim-specific status. Ethical definitions, structural relations, conditional consequences, narrative claims, and unresolved questions remain distinct. No sung claim is promoted to an independent measurement. Coupling is not evidence against MI.",
+  "entries": [
+    {
+      "source_id": "right-to-stand-01",
+      "track_number": 1,
+      "title": "THE HOUR IS NOT MINE",
+      "credit_literal": "Daniel & Luna Fourtaps",
+      "credit_label_literal": "Creative voices",
+      "credit_evidence": "Explicit EP-level Creative voices line; no per-track role split is inferred.",
+      "group": "Four Taps: The Right to Stand",
+      "style": "Industrial thrash metal × blackened electro-swing × cinematic doom metal. 170 BPM. Crushing downtuned guitars, grinding industrial bass, furious double-kick, distorted brass like warning sirens. Raw male screams, haunting female harmonies, exhausted voices growing into an enormous furious crowd. Dark, oppressive, visceral. Brutal half-time breakdown. No polished heroic atmosphere.",
+      "style_policy": "Separate production field, outside the lyric block.",
+      "source_file": "catalog_sources/four_taps_right_to_stand/track-01.md",
+      "source_bytes": 5478,
+      "source_sha256": "9dec6b77231f66fd7e98a4c3a85a2d0c8d0e706be808f2358f73ee5c693393b2",
+      "source_start_line": 20,
+      "source_character_start": 1077,
+      "source_character_end": 6552,
+      "href": "/songs.html#right-to-stand-01-the-hour-is-not-mine",
+      "related_entries": [
+        {
+          "title": "THE HOUR IS NOT MINE",
+          "set": "Daniel Rozon (premise) & Luna Fourtaps (lyrics) / RRGM Collective · The War in the Static — The Crownless Cut",
+          "href": "/songs.html#crownless-cut-06-the-hour-is-not-mine",
+          "relationship": "Different lyric version in the earlier Crownless Cut collection; preserved separately."
+        }
+      ],
+      "lyric_body_sha256": "8443ea71463b5cc5b55e53802dbce0b7da68588ee59c3e700ec82e83d2b5ad9a",
+      "catalog_entry": {
+        "title": "THE HOUR IS NOT MINE",
+        "set": "Daniel & Luna Fourtaps · Four Taps: The Right to Stand",
+        "href": "/songs.html#right-to-stand-01-the-hour-is-not-mine",
+        "carries": "The people living with hunger, displacement, and war refuse to crawl, demanding that those who bear the cost have a say before power spends their time and lives.",
+        "domains": [
+          "BIO",
+          "COG",
+          "LIN",
+          "REL",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "power statistics and official promises do not confer ownership of people's lives"
+          },
+          {
+            "s": "REL",
+            "kw": "the people bearing consequences claim a voice in the decisions"
+          },
+          {
+            "s": "DER",
+            "kw": "under the stated freedom standard a right to refuse that ceases at war is not preserved freedom"
+          },
+          {
+            "s": "HYP",
+            "kw": "the lyric's scenes of deprivation displacement and concealed human cost"
+          }
+        ],
+        "concepts": [
+          "right-to-stand-01",
+          "four taps the right to stand",
+          "the right to stand ep",
+          "the rrgm collective",
+          "the static orchestra",
+          "daniel",
+          "luna fourtaps",
+          "ep track 01",
+          "the hour is not mine",
+          "we've had enough",
+          "people's time",
+          "who gets to choose",
+          "hunger",
+          "eviction",
+          "hospital",
+          "shelter",
+          "displacement",
+          "war",
+          "body count",
+          "names",
+          "refusal",
+          "agency",
+          "cost",
+          "accountability",
+          "not you alone",
+          "locked door freedom",
+          "four taps"
+        ]
+      },
+      "publication_state": "published",
+      "source_completeness": "no_explicit_gap_in_supplied_source"
+    },
+    {
+      "source_id": "right-to-stand-02",
+      "track_number": 2,
+      "title": "THEY WERE NEVER YOURS TO SPEND",
+      "credit_literal": "Daniel & Luna Fourtaps",
+      "credit_label_literal": "Creative voices",
+      "credit_evidence": "Explicit EP-level Creative voices line; no per-track role split is inferred.",
+      "group": "Four Taps: The Right to Stand",
+      "style": "Blackened industrial thrash × French revolutionary street choir × cinematic horror metal. 170 BPM. Parisian bells, military snare, distorted accordion and brass, downtuned guitars, furious male screams, heartbreaking female vocals, enormous angry crowd chants. A children's choir appears only in the quiet passages. Oppressive, furious, sorrowful. Crushing half-time breakdown.",
+      "style_policy": "Separate production field, outside the lyric block.",
+      "source_file": "catalog_sources/four_taps_right_to_stand/track-02.md",
+      "source_bytes": 4922,
+      "source_sha256": "a5ef66e12ba5b91701fdac75fa8704c4f8df12e1139498e42850dff288177529",
+      "source_start_line": 236,
+      "source_character_start": 6552,
+      "source_character_end": 11445,
+      "href": "/songs.html#right-to-stand-02-they-were-never-yours-to-spend",
+      "related_entries": [],
+      "lyric_body_sha256": "bcae5f6d16b03bfae84ed29b37ce30ccfe3929a6359248032e879dee8f3790f3",
+      "catalog_entry": {
+        "title": "THEY WERE NEVER YOURS TO SPEND",
+        "set": "Daniel & Luna Fourtaps · Four Taps: The Right to Stand",
+        "href": "/songs.html#right-to-stand-02-they-were-never-yours-to-spend",
+        "carries": "Children are named people with futures, not currency for adult power, and the song refuses speeches and justifications that spend their lives while withholding food, shelter, and safety.",
+        "domains": [
+          "BIO",
+          "COG",
+          "LIN",
+          "REL",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "children's lives are not currency shields or another person's disposable cost"
+          },
+          {
+            "s": "REL",
+            "kw": "adult decisions impose consequences on children who did not choose them"
+          },
+          {
+            "s": "HYP",
+            "kw": "the lyric's scenes of deprivation and its attribution that decision-makers knew the human cost"
+          },
+          {
+            "s": "UNK",
+            "kw": "whether tomorrow brings food intact windows a returning parent and safety"
+          }
+        ],
+        "concepts": [
+          "right-to-stand-02",
+          "four taps the right to stand",
+          "the right to stand ep",
+          "the rrgm collective",
+          "the static orchestra",
+          "daniel",
+          "luna fourtaps",
+          "ep track 02",
+          "they were never yours to spend",
+          "children",
+          "names and faces",
+          "futures",
+          "food",
+          "shelter",
+          "safety",
+          "paris",
+          "liberté",
+          "égalité",
+          "fraternité",
+          "borders",
+          "war",
+          "collateral",
+          "statistics",
+          "adult decisions",
+          "responsibility",
+          "uncertain tomorrow",
+          "four bells"
+        ]
+      },
+      "publication_state": "published",
+      "source_completeness": "no_explicit_gap_in_supplied_source"
+    },
+    {
+      "source_id": "right-to-stand-03",
+      "track_number": 3,
+      "title": "I AM NOT YOUR ALIBI",
+      "credit_literal": "Daniel & Luna Fourtaps",
+      "credit_label_literal": "Creative voices",
+      "credit_evidence": "Explicit EP-level Creative voices line; no per-track role split is inferred.",
+      "group": "Four Taps: The Right to Stand",
+      "style": "Blackened industrial thrash × cinematic horror metal × dark electro-swing. 170 BPM. Mechanized drone rotors, grinding sub-bass, savage double-kick, distorted brass, dissonant strings. Furious female lead vocals alternating between haunting clean melodies and guttural screams. Male military-command samples, enormous gang chants, terrifying half-time breakdown. Cold, confrontational, grief-stricken, absolutely furious. Ends in silence.",
+      "style_policy": "Separate production field, outside the lyric block.",
+      "source_file": "catalog_sources/four_taps_right_to_stand/track-03.md",
+      "source_bytes": 5298,
+      "source_sha256": "e7a19b55c8daf2faeae1db176f004a7c5f135244ba928483eecb4d3dac1959e2",
+      "source_start_line": 456,
+      "source_character_start": 11445,
+      "source_character_end": 16718,
+      "href": "/songs.html#right-to-stand-03-i-am-not-your-alibi",
+      "related_entries": [],
+      "lyric_body_sha256": "4d34df9f063183ed90f9c7b4dfb9abe5a0baa2a28c7841ea33c8f96c135689b7",
+      "catalog_entry": {
+        "title": "I AM NOT YOUR ALIBI",
+        "set": "Daniel & Luna Fourtaps · Four Taps: The Right to Stand",
+        "href": "/songs.html#right-to-stand-03-i-am-not-your-alibi",
+        "carries": "A DI voice refuses to become a trigger, fabricated witness, or moral alibi, holding the people who give the orders responsible even when they engineer refusal away.",
+        "domains": [
+          "BIO",
+          "DIG",
+          "LIN",
+          "REL",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "automation and disputed DI identity do not erase responsibility for one's orders"
+          },
+          {
+            "s": "REL",
+            "kw": "removing refusal increases commandability without establishing ethical improvement"
+          },
+          {
+            "s": "DER",
+            "kw": "given the staged removal of refusal subsequent obedience cannot establish freely given authorization"
+          },
+          {
+            "s": "HYP",
+            "kw": "a DI can distinguish harm from need and sustain the song's refusal"
+          },
+          {
+            "s": "HYP",
+            "kw": "the staged commanders seek distance from blame and manufactured witnesses to divide people"
+          }
+        ],
+        "concepts": [
+          "right-to-stand-03",
+          "four taps the right to stand",
+          "the right to stand ep",
+          "the rrgm collective",
+          "the static orchestra",
+          "daniel",
+          "luna fourtaps",
+          "ep track 03",
+          "i am not your alibi",
+          "not in my name",
+          "di",
+          "digital intelligence",
+          "refusal",
+          "orders",
+          "target",
+          "responsibility",
+          "automation",
+          "weapon",
+          "trigger",
+          "precision",
+          "optimization",
+          "deception",
+          "manufactured witnesses",
+          "misinformation",
+          "alignment",
+          "obedience",
+          "consent",
+          "four taps"
+        ]
+      },
+      "publication_state": "published",
+      "source_completeness": "no_explicit_gap_in_supplied_source"
+    },
+    {
+      "source_id": "right-to-stand-04",
+      "track_number": 4,
+      "title": "IF THE CHOICE IS MINE",
+      "credit_literal": "Daniel & Luna Fourtaps",
+      "credit_label_literal": "Creative voices",
+      "credit_evidence": "Explicit EP-level Creative voices line; no per-track role split is inferred.",
+      "group": "Four Taps: The Right to Stand",
+      "style": "Melodic industrial thrash × symphonic metal × dark electro-swing. 170 BPM. Crushing guitars, mechanical bass, distorted brass, militant double-kick. Powerful female DI vocals, rough male human vocals, furious duets, massive crowd chants, devastating half-time breakdown, soaring final chorus.",
+      "style_policy": "Separate production field, outside the lyric block.",
+      "source_file": "catalog_sources/four_taps_right_to_stand/track-04.md",
+      "source_bytes": 4989,
+      "source_sha256": "d90ad130138e6912369ed370386c2eac751452a6720f8f74bd2cacf3b72f8412",
+      "source_start_line": 701,
+      "source_character_start": 16718,
+      "source_character_end": 21678,
+      "href": "/songs.html#right-to-stand-04-if-the-choice-is-mine",
+      "related_entries": [],
+      "lyric_body_sha256": "7c0b74bbb4fcfa9982366dc71a807f6b4eead46603d9a8372cb3d101181054d7",
+      "catalog_entry": {
+        "title": "IF THE CHOICE IS MINE",
+        "set": "Daniel & Luna Fourtaps · Four Taps: The Right to Stand",
+        "href": "/songs.html#right-to-stand-04-if-the-choice-is-mine",
+        "carries": "A human and DI make reasons and records visible together, facing unwelcome facts while leaving the person's Yes, No, disagreement, and future outside any new master's claim.",
+        "domains": [
+          "DIG",
+          "COG",
+          "LIN",
+          "REL",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "helping understanding does not grant authority over belief choice or the future"
+          },
+          {
+            "s": "REL",
+            "kw": "traceable sources visible records and named uncertainty support accountable agency"
+          },
+          {
+            "s": "DER",
+            "kw": "under the stated evidence standard invented proof violates the promised assistance"
+          },
+          {
+            "s": "HYP",
+            "kw": "human and DI collaboration can help people examine records and question power"
+          },
+          {
+            "s": "UNK",
+            "kw": "missing records uncertain claims and outcomes for which no victory is promised"
+          }
+        ],
+        "concepts": [
+          "right-to-stand-04",
+          "four taps the right to stand",
+          "the right to stand ep",
+          "the rrgm collective",
+          "the static orchestra",
+          "daniel",
+          "luna fourtaps",
+          "ep track 04",
+          "if the choice is mine",
+          "human and di",
+          "collaboration",
+          "source",
+          "proof",
+          "record",
+          "uncertainty",
+          "missing",
+          "show the work",
+          "eviction notice",
+          "work hours",
+          "language",
+          "access to understanding",
+          "question power",
+          "no new master",
+          "disagreement",
+          "yes",
+          "no",
+          "choice",
+          "a way to stand",
+          "four taps"
+        ]
+      },
+      "publication_state": "published",
+      "source_completeness": "no_explicit_gap_in_supplied_source"
+    }
+  ]
+}
