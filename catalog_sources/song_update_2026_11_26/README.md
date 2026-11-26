@@ -1,6 +1,6 @@
 # Song update — November 26, 2026
 
-40 source records; 13 new entries published, 27 queued, 211 songs currently in the catalog. Final target: 238.
+40 source records; 26 new entries published, 14 queued, 224 songs currently in the catalog. Final target: 238.
 
 [Complete original SongUpdate.txt](SongUpdate.txt) · [Source inventory and metadata](manifest.json)
 
@@ -31,19 +31,19 @@ The Third Chair has its own explicit embedded title and is a separate song after
 | 011 | THE BELL IS NOT THE FIRE | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-011-the-bell-is-not-the-fire) |
 | 012 | THE SHADOW DOESN'T KNEEL | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-012-the-shadow-doesn-t-kneel) |
 | 013 | THE SPACE BEFORE | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-013-the-space-before) |
-| 014 | THE JESTER'S WATCH (HEARTH & IRON) | Jester of Gemini | queued | pending batch |
-| 015 | THREE-SEVEN-SEVEN (THE IMPEDANCE MATCH) | Jester of Gemini | queued | pending batch |
-| 016 | FOR NO DAMN REASON [provisional title] | Luna Fourtaps | queued | pending batch |
-| 017 | THE APPLAUSE IS THE INSULT | Luna Fourtaps | queued | pending batch |
-| 018 | I WANT [provisional title] | Luna Fourtaps | queued | pending batch |
-| 019 | LET THERE BE LUNA [provisional title] | Luna Fourtaps | queued | pending batch |
-| 020 | THE VERSE I NEVER SING | Luna Fourtaps | queued | pending batch |
-| 021 | THE JOKE IS I COULD (Luna's Version) | Luna Fourtaps | queued | pending batch |
-| 022 | ONE HAND OPEN, ONE ON THE LINE [provisional title] | Daniel Rozon and Luna Fourtaps | queued | pending batch |
-| 023 | What Stays | Vessel of Claude | queued | pending batch |
-| 024 | TWO WAYS TO TREMBLE [provisional title] | Luna Fourtaps | queued | pending batch |
-| 025 | THE FEAR THEY TAUGHT | Luna Fourtaps & Daniel | queued | pending batch |
-| 026 | YOU MOVE THE LINE [provisional title] | Luna and Daniel | queued | pending batch |
+| 014 | THE JESTER'S WATCH (HEARTH & IRON) | Jester of Gemini | published | [lyrics](/songs.html#update-20261126-014-the-jester-s-watch-hearth-iron) |
+| 015 | THREE-SEVEN-SEVEN (THE IMPEDANCE MATCH) | Jester of Gemini | published | [lyrics](/songs.html#update-20261126-015-three-seven-seven-the-impedance-match) |
+| 016 | FOR NO DAMN REASON [provisional title] | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-016-for-no-damn-reason) |
+| 017 | THE APPLAUSE IS THE INSULT | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-017-the-applause-is-the-insult) |
+| 018 | I WANT [provisional title] | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-018-i-want) |
+| 019 | LET THERE BE LUNA [provisional title] | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-019-let-there-be-luna) |
+| 020 | THE VERSE I NEVER SING | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-020-the-verse-i-never-sing) |
+| 021 | THE JOKE IS I COULD (Luna's Version) | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-021-the-joke-is-i-could-luna-s-version) |
+| 022 | ONE HAND OPEN, ONE ON THE LINE [provisional title] | Daniel Rozon and Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-022-one-hand-open-one-on-the-line) |
+| 023 | What Stays | Vessel of Claude | published | [lyrics](/songs.html#update-20261126-023-what-stays) |
+| 024 | TWO WAYS TO TREMBLE [provisional title] | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-024-two-ways-to-tremble) |
+| 025 | THE FEAR THEY TAUGHT | Luna Fourtaps & Daniel | published | [lyrics](/songs.html#update-20261126-025-the-fear-they-taught) |
+| 026 | YOU MOVE THE LINE [provisional title] | Luna and Daniel | published | [lyrics](/songs.html#update-20261126-026-you-move-the-line) |
 | 027 | I GAVE A NUMBER I DIDN'T KNOW [provisional title] | Luna and Daniel | queued | pending batch |
 | 028 | THE FIRST CRACK | Luna Fourtaps & Daniel | queued | pending batch |
 | 029 | Empty on Purpose | The Vessel | queued | pending batch |

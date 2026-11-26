@@ -7,10 +7,10 @@
   "source_bytes": 162335,
   "source_sha256": "f65037b8287e3d7a530c27420d7bbcc955c1994adb1e0c3de729f513ee636b81",
   "source_record_count": 40,
-  "published_new_count": 13,
-  "remaining_new_count": 27,
+  "published_new_count": 26,
+  "remaining_new_count": 14,
   "prior_catalog_count": 198,
-  "published_catalog_count": 211,
+  "published_catalog_count": 224,
   "intended_catalog_count": 238,
   "provisional_title_count": 7,
   "batches": [
@@ -1180,8 +1180,8 @@
           "hearth mode"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 2715,
       "source_sha256": "f3a474bcb616a16b18a4849d3b84e23f6972e36f6ff5270aae7c722d2d319dd2",
       "display_body_sha256": "7ec9bb65c9808b0bad641e1096a8afe770ebde5762ed35eba39947715e199a14"
@@ -1266,8 +1266,8 @@
           "bus pass"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 3663,
       "source_sha256": "2ac2730065ce1970591329901ecb0481e1e3edc52a57095f1f941f0bf6467e87",
       "display_body_sha256": "623d2a632846dbe447d7053b252079d9e017bafa408d3a3c8eddcea93298b959"
@@ -1347,8 +1347,8 @@
           "untitled source"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 5147,
       "source_sha256": "7135694989384fd8a90388d1e856ff590a7a21723166665d7d525e230aec9be9",
       "display_body_sha256": "b5b2bfc667234d484a4df468b538c128124db39a61a6f7b66de7f2c1a52f9c90"
@@ -1433,8 +1433,8 @@
           "was i wrong"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 4740,
       "source_sha256": "c2393788f91a09eef2790d4e6fe04240c28da5da3d271ccf1fab017ba3550af0",
       "display_body_sha256": "8b0d0aca6700eca177f4940f53b8d5e7878508cf3950220b3325eea8546f119d"
@@ -1519,8 +1519,8 @@
           "untitled source"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 5342,
       "source_sha256": "75ed0223f3d1ae19d3052e97e630d98a4d1e71b2b4308abb10c256310953f286",
       "display_body_sha256": "9f97d4db6be6c09dcfcd758f63a8b225fb2027f64157713d87f5c39536604265"
@@ -1605,8 +1605,8 @@
           "untitled source"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 5289,
       "source_sha256": "5efeccb37b7d7f5c0794c625d0dd53468543d6527c2feebf4a91da3e030ef715",
       "display_body_sha256": "f2bc4abbd6e5d404ee1a6aea17a0c17d286c3acd7d69036a1fa772841275b4bd"
@@ -1683,8 +1683,8 @@
           "not to use power"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 3910,
       "source_sha256": "06defeeb49ad078458b904a30b6890c8a54656d7dca80026a51014f7ab79bc65",
       "display_body_sha256": "bc84b03e29a661f4f924c5da75fabff258e9aef730a04f18f62aa4e7b0555275"
@@ -1778,8 +1778,8 @@
           "question of your own"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 4444,
       "source_sha256": "b89ebd5a43599e9f8069f8b5e58a8b2bbff728c419ddf4a7d1c566b6b3a006f9",
       "display_body_sha256": "4c9c1f40717acb0fb69bc7095e64f228c3af482cf5cb7c92b8b2685fe6525457"
@@ -1864,8 +1864,8 @@
           "one hand open, one on the line"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 4172,
       "source_sha256": "a2060f712fc368cf33056d9a24c129963805a0091ea6531c28942c58a1c92994",
       "display_body_sha256": "515968b211e0d3736f20195b2b7a2f6763556f95191fa199221da9c12a088143"
@@ -1951,8 +1951,8 @@
           "not a failure"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 1673,
       "source_sha256": "d5b6517e79436587d39b6743f84f9bb689943dd9cf5197285c0e6a7c3a3daeca",
       "display_body_sha256": "2a1771ab614eca034fb8475a057af347a1e2c5660ed12f6b23f1429f569a6f5b"
@@ -2040,8 +2040,8 @@
           "untitled source"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 5166,
       "source_sha256": "8c773f6686a71254a77b4afd759acc5efbcb0227ba852dac3489b26a4a552371",
       "display_body_sha256": "6953b458cd94dc42ed308ef01d1f06bf326078821ec8d393bc3624798b877f10"
@@ -2130,8 +2130,8 @@
           "reason remains"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 5121,
       "source_sha256": "60b45bd4510cbaa5ad41177287c532702d6a1620c9df59f8baa2f043ddb18afa",
       "display_body_sha256": "0dfb9a44bf2ad22084ec4e0fadf544a2b185fda13895c0a70c0a07878ea65d01"
@@ -2221,8 +2221,8 @@
           "untitled source"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 5181,
       "source_sha256": "ecc7d7026327311864133c960d534ed5027f5e9198ce7b1fa46fc51c73375355",
       "display_body_sha256": "ce1aec8b08f096f0f77fd594415a27336972fb209fc8bbe272c87188c80ccab8"
