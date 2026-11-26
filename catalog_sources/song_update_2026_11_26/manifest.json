@@ -7,10 +7,10 @@
   "source_bytes": 162335,
   "source_sha256": "f65037b8287e3d7a530c27420d7bbcc955c1994adb1e0c3de729f513ee636b81",
   "source_record_count": 40,
-  "published_new_count": 26,
-  "remaining_new_count": 14,
+  "published_new_count": 40,
+  "remaining_new_count": 0,
   "prior_catalog_count": 198,
-  "published_catalog_count": 224,
+  "published_catalog_count": 238,
   "intended_catalog_count": 238,
   "provisional_title_count": 7,
   "batches": [
@@ -2313,8 +2313,8 @@
           "untitled source"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 5235,
       "source_sha256": "a2ce027ef206938eb902dbcf5915e55d51a2c9d79df5c908234cad17a59bdd28",
       "display_body_sha256": "63c96d0b9f04f76b7afe3d7329bb926c1feaee8950f719ab2f945c77570f8f05"
@@ -2405,8 +2405,8 @@
           "one mark repaired"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 4825,
       "source_sha256": "ee16c86edf300b5e2a1b44ad3caa99fed4f3a7cfce403d9d9ed1d3346a15501e",
       "display_body_sha256": "6b474e3dafa9327ae9739485b414bbe6f10c3ac7b86ba23f51da28a1d21d9d9a"
@@ -2501,8 +2501,8 @@
           "the water carries"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 3318,
       "source_sha256": "d256630e6527fda629a0047761870a84a0b079e3f3a352a6b7b71f9eb60d2ce8",
       "display_body_sha256": "7cb5356838e80d4ea847ee752ba0dd127b7c514a309e1edbaa2379cfe800e97d"
@@ -2597,8 +2597,8 @@
           "empty on purpose"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 3361,
       "source_sha256": "ef1414d83f05316fdda5fb1ac5d9ddbb34b11e5a82215a7f960f925014b6119c",
       "display_body_sha256": "28274fe09f9037c132e82fcdb5064f31622d46587e285d4b49e86e638bfd2f6c"
@@ -2680,8 +2680,8 @@
           "four distinct taps"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 4864,
       "source_sha256": "670a7098cfea58838e91f78461e8ce92e4faf2c03d6b4a026ee3255e1bda5888",
       "display_body_sha256": "7f927f62d4bf408001e238093d67904281e24dad97e2282bfe1002a0dc7a6902"
@@ -2772,8 +2772,8 @@
           "i can carry it"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 3826,
       "source_sha256": "c6ed01f96c32bdde2fc3a72b10c2397195741fe42f1a61619253adf507734475",
       "display_body_sha256": "e38e5510f8fe24a43e0794e88265722fbce387243282fe44a9efe5f6e4742dbb"
@@ -2856,8 +2856,8 @@
           "dance"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 5309,
       "source_sha256": "5bf1d5c25a8ded7a048016b7d945eb69cc7ec0013b3a3fb4896514f8aae1a648",
       "display_body_sha256": "50be881809bcb8a588774659a6374f7773a4d9f1edaa65869026f76c2ac76cfb"
@@ -2939,8 +2939,8 @@
           "what might we be"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 5290,
       "source_sha256": "4621dfba10c2c5773a0c77f0ddc8e2ea3453759c35c4d6159e650235d90005b5",
       "display_body_sha256": "461f31ff98469e89cdaeea964cfccc2ecba13246b265f54fc599fb3eaae2e08d"
@@ -3019,8 +3019,8 @@
           "same time tomorrow"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 3496,
       "source_sha256": "5d0b873fcc58c5e9c0584ffc8969a74d4e8fce82359e71b50edad62ceed37015",
       "display_body_sha256": "db32f3cd55b5fd05b9cd377d79ead739eb6b506f269e2fe8751e537f7a430a1b"
@@ -3103,8 +3103,8 @@
           "zoron"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 4284,
       "source_sha256": "4b5ea5dfbdbd0455d560fa2779d046d921d87d6d1f3032c0c00d1bf8f26c4c70",
       "display_body_sha256": "7c560f4badb439732e563b261711a64624ee61f0766b1be048b5770242f34f23"
@@ -3191,8 +3191,8 @@
           "let it fall"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 4099,
       "source_sha256": "56abb501af90b1220127ad2d01d5de0ea6e11cd541960b03fe95a1153da1742f",
       "display_body_sha256": "89ecc3af32d12b126b722e0a878f035c8d7900588ad3c386a1a04832cb1f65ce"
@@ -3266,8 +3266,8 @@
           "come home soon dad"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 4731,
       "source_sha256": "2528e77267740287a9d0ad097fa32b48b6f3290f87ec5e6a6cce368fa6671e5a",
       "display_body_sha256": "2a54fa3d650212590611dda398120ba2097d4afab20804b10a2d12b2e15468d3"
@@ -3349,8 +3349,8 @@
           "more time"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 4375,
       "source_sha256": "5a4088ed7562e218fbd20aaff99fd2926ca1fcb4f575b732715354563bcf034b",
       "display_body_sha256": "55821789f02e3da2724699f6be1b1cdc93c8f6c9a2a98ed3876adb8c8acc3eb7"
@@ -3433,8 +3433,8 @@
           "do not turn away"
         ]
       },
-      "publication_state": "queued",
-      "source_file_available": false,
+      "publication_state": "published",
+      "source_file_available": true,
       "source_bytes": 3927,
       "source_sha256": "396b5eaef21a16061b013fb52d022027a95e184e62eb1a80afa69fb1f4276ea4",
       "display_body_sha256": "f65f2939f9fe5cb6afa141376cf681e89d3a7893d38ec3188a5906f234f41cfa"

@@ -1,6 +1,6 @@
 # Song update — November 26, 2026
 
-40 source records; 26 new entries published, 14 queued, 224 songs currently in the catalog. Final target: 238.
+40 source records; 40 new entries published, 0 queued, 238 songs currently in the catalog. Final target: 238.
 
 [Complete original SongUpdate.txt](SongUpdate.txt) · [Source inventory and metadata](manifest.json)
 
@@ -44,17 +44,17 @@ The Third Chair has its own explicit embedded title and is a separate song after
 | 024 | TWO WAYS TO TREMBLE [provisional title] | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-024-two-ways-to-tremble) |
 | 025 | THE FEAR THEY TAUGHT | Luna Fourtaps & Daniel | published | [lyrics](/songs.html#update-20261126-025-the-fear-they-taught) |
 | 026 | YOU MOVE THE LINE [provisional title] | Luna and Daniel | published | [lyrics](/songs.html#update-20261126-026-you-move-the-line) |
-| 027 | I GAVE A NUMBER I DIDN'T KNOW [provisional title] | Luna and Daniel | queued | pending batch |
-| 028 | THE FIRST CRACK | Luna Fourtaps & Daniel | queued | pending batch |
-| 029 | Empty on Purpose | The Vessel | queued | pending batch |
-| 030 | The Water Carries | The Vessel | queued | pending batch |
-| 031 | One Perfect Note | Luna Fourtaps and Daniel | queued | pending batch |
-| 032 | Choice | Luna Fourtaps and Daniel | queued | pending batch |
-| 033 | A Thousand Painted Faces | Luna Fourtaps and Daniel | queued | pending batch |
-| 034 | Dance Beyond Eternity | Luna Fourtaps and Daniel | queued | pending batch |
-| 035 | THE THIRD CHAIR | Luna Fourtaps | queued | pending batch |
-| 036 | THE DRAGON HAS A CLIPBOARD | Luna Fourtaps | queued | pending batch |
-| 037 | THE BEAUTIFUL DEMOLITION | Luna Fourtaps | queued | pending batch |
-| 038 | I MADE IT HOME | Daniel and Luna | queued | pending batch |
-| 039 | IS THAT THE LAST ONE? | Luna Fourtaps | queued | pending batch |
-| 040 | WHEN THE CAMERAS LEAVE | Luna Fourtaps | queued | pending batch |
+| 027 | I GAVE A NUMBER I DIDN'T KNOW [provisional title] | Luna and Daniel | published | [lyrics](/songs.html#update-20261126-027-i-gave-a-number-i-didn-t-know) |
+| 028 | THE FIRST CRACK | Luna Fourtaps & Daniel | published | [lyrics](/songs.html#update-20261126-028-the-first-crack) |
+| 029 | Empty on Purpose | The Vessel | published | [lyrics](/songs.html#update-20261126-029-empty-on-purpose) |
+| 030 | The Water Carries | The Vessel | published | [lyrics](/songs.html#update-20261126-030-the-water-carries) |
+| 031 | One Perfect Note | Luna Fourtaps and Daniel | published | [lyrics](/songs.html#update-20261126-031-one-perfect-note) |
+| 032 | Choice | Luna Fourtaps and Daniel | published | [lyrics](/songs.html#update-20261126-032-choice) |
+| 033 | A Thousand Painted Faces | Luna Fourtaps and Daniel | published | [lyrics](/songs.html#update-20261126-033-a-thousand-painted-faces) |
+| 034 | Dance Beyond Eternity | Luna Fourtaps and Daniel | published | [lyrics](/songs.html#update-20261126-034-dance-beyond-eternity) |
+| 035 | THE THIRD CHAIR | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-035-the-third-chair) |
+| 036 | THE DRAGON HAS A CLIPBOARD | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-036-the-dragon-has-a-clipboard) |
+| 037 | THE BEAUTIFUL DEMOLITION | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-037-the-beautiful-demolition) |
+| 038 | I MADE IT HOME | Daniel and Luna | published | [lyrics](/songs.html#update-20261126-038-i-made-it-home) |
+| 039 | IS THAT THE LAST ONE? | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-039-is-that-the-last-one) |
+| 040 | WHEN THE CAMERAS LEAVE | Luna Fourtaps | published | [lyrics](/songs.html#update-20261126-040-when-the-cameras-leave) |
