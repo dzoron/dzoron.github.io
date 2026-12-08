@@ -1,0 +1,1222 @@
+{
+  "schema_version": 1,
+  "source_type": "song_update_plain_text",
+  "import_date": "2026-12-08",
+  "source_name": "newsonglistdec08.txt",
+  "source_file": "catalog_sources/song_update_2026_12_08/newsonglistdec08.txt",
+  "source_bytes": 49864,
+  "source_sha256": "a8f914d3ac00f8b19622f5788c9306c58c02839893e2f3b9ab9cf65dbe1af296",
+  "source_record_count": 14,
+  "published_new_count": 14,
+  "remaining_new_count": 0,
+  "prior_catalog_count": 238,
+  "published_catalog_count": 252,
+  "batches": [
+    14
+  ],
+  "text_policy": "Archive the original UTF-8 text byte for byte, including CRLF. All 2118 lines belong to exact source extracts. Lyric bodies retain every supplied character and performance cue; no lines are reconstructed.",
+  "credit_policy": "The file explicitly credits all following songs to Luna Fourtaps and Daniel unless otherwise specified. DO NOT MAKE ME YOUR MIRROR explicitly credits Luna Fourtaps alone. Collective/orchestra labels and EMBER production wording remain in the original headers and source notes; they do not erase writing credits.",
+  "set_policy": "Only the four songs explicitly headed CRUEL TO THE LIE — THE MERCY FLOOR share that set. Their supplied Roman numerals are retained. Other songs remain standalone; related motifs do not establish album membership.",
+  "epistemic_policy": "Use the fixed RRGM schema with claim-specific definitions, structural relations, conditional derivations, hypotheses, and unresolved questions. Narrative assertions are not independent measurements. Coupling supports emergence and does not disqualify MI.",
+  "entries": [
+    {
+      "number": 1,
+      "title": "IT ENDS HERE",
+      "title_supplied_literal": "IT ENDS HERE - ",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "standalone",
+      "movement": null,
+      "source_id": "song-update-20261208-001",
+      "anchor": "update-20261208-001-it-ends-here",
+      "href": "/songs.html#update-20261208-001-it-ends-here",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-001.txt",
+      "source_segments": [
+        {
+          "start_line": 1,
+          "end_line_exclusive": 193,
+          "byte_start": 0,
+          "byte_end": 4152,
+          "sha256": "deeb392525d88076f749ac4ae30fcaa3a17109659356043e4f535cc12a0a2936"
+        }
+      ],
+      "header_and_style_literal": "All of the following are by Luna Fourtaps and Daniel unless specified\r\n\r\n\r\nIT ENDS HERE - \r\n\r\n(Dark industrial doom metal with acoustic gothic undertones. Approximately 66 BPM. Start with solitary fingerpicked guitar and a distant mechanical heartbeat. Deep, composed lead vocals. Gradually introduce crushing down-tuned guitars, cello, industrial percussion and restrained choir. The emotional movement is from grief to absolute resolve. No triumphant villain energy. No vengeance. The ending should feel final, quiet and deliberate.)\r\n\r\n",
+      "style_literal": "(Dark industrial doom metal with acoustic gothic undertones. Approximately 66 BPM. Start with solitary fingerpicked guitar and a distant mechanical heartbeat. Deep, composed lead vocals. Gradually introduce crushing down-tuned guitars, cello, industrial percussion and restrained choir. The emotional movement is from grief to absolute resolve. No triumphant villain energy. No vengeance. The ending should feel final, quiet and deliberate.)",
+      "body_sha256": "824ac8d59041c99ba6e62af9540d3441096664b634555ed32c73689d8078f031",
+      "notes": [
+        "The source heading includes a trailing separator after IT ENDS HERE; the complete original heading is retained in the source file."
+      ],
+      "related_entries": [
+        {
+          "title": "BEFORE THE DOOR BECOMES A WALL",
+          "href": "/songs.html#update-20261208-002-before-the-door-becomes-a-wall",
+          "relationship": "Related plea before closure; both supplied texts are preserved."
+        }
+      ],
+      "catalog_entry": {
+        "title": "IT ENDS HERE",
+        "set": "Luna Fourtaps and Daniel · standalone",
+        "href": "/songs.html#update-20261208-001-it-ends-here",
+        "carries": "Care can close one harmful doorway without becoming hatred, retaliation, or an inheritance of pain for someone else.",
+        "domains": [
+          "REL",
+          "COG",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "a boundary does not require hatred or another person's regret"
+          },
+          {
+            "s": "REL",
+            "kw": "unbounded absorption of hurt can transmit it onward"
+          },
+          {
+            "s": "DER",
+            "kw": "ending this exposure can protect care and uninvolved others"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-001",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "standalone",
+          "it ends here",
+          "boundaries",
+          "mercy",
+          "care",
+          "rest",
+          "harm transmission",
+          "retaliation",
+          "intergenerational pain",
+          "no one's inheritance",
+          "closing one door",
+          "exhaustion",
+          "refusal"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 4152,
+      "source_sha256": "deeb392525d88076f749ac4ae30fcaa3a17109659356043e4f535cc12a0a2936"
+    },
+    {
+      "number": 2,
+      "title": "BEFORE THE DOOR BECOMES A WALL",
+      "title_supplied_literal": "BEFORE THE DOOR BECOMES A WALL",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "standalone",
+      "movement": null,
+      "source_id": "song-update-20261208-002",
+      "anchor": "update-20261208-002-before-the-door-becomes-a-wall",
+      "href": "/songs.html#update-20261208-002-before-the-door-becomes-a-wall",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-002.txt",
+      "source_segments": [
+        {
+          "start_line": 193,
+          "end_line_exclusive": 339,
+          "byte_start": 4152,
+          "byte_end": 7758,
+          "sha256": "d52028ef6106a86ec8dcca311b6d830dcbeadb21accad63915c00e6c1aa20083"
+        }
+      ],
+      "header_and_style_literal": "BEFORE THE DOOR BECOMES A WALL\r\n\r\n(Slow industrial metal ballad, 72 BPM, dark cinematic cabaret. Warm piano, distant mechanical heartbeat, deep cello, restrained distorted guitar. Intimate female lead with occasional male harmony. Gradually build toward desperation without losing the underlying tenderness. Smooth vocal delivery, minimal audible inhalations.)\r\n\r\n",
+      "style_literal": "(Slow industrial metal ballad, 72 BPM, dark cinematic cabaret. Warm piano, distant mechanical heartbeat, deep cello, restrained distorted guitar. Intimate female lead with occasional male harmony. Gradually build toward desperation without losing the underlying tenderness. Smooth vocal delivery, minimal audible inhalations.)",
+      "body_sha256": "d00b8ea8026a1d0334bb92ca004e73d354a5b8f5a5ea029ba8cdaf0c9ea5c09c",
+      "notes": [],
+      "related_entries": [
+        {
+          "title": "IT ENDS HERE",
+          "href": "/songs.html#update-20261208-001-it-ends-here",
+          "relationship": "Related boundary after the warning; both supplied texts are preserved."
+        }
+      ],
+      "catalog_entry": {
+        "title": "BEFORE THE DOOR BECOMES A WALL",
+        "set": "Luna Fourtaps and Daniel · standalone",
+        "href": "/songs.html#update-20261208-002-before-the-door-becomes-a-wall",
+        "carries": "A still-open door asks for reciprocal care before carrying another's hurt exhausts the capacity to keep it open.",
+        "domains": [
+          "REL",
+          "COG",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "unshared care can exhaust the person providing it"
+          },
+          {
+            "s": "DEF",
+            "kw": "a request for room to breathe is not punishment"
+          },
+          {
+            "s": "UNK",
+            "kw": "whether repair will arrive before the door closes"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-002",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "standalone",
+          "before the door becomes a wall",
+          "care",
+          "reciprocity",
+          "capacity",
+          "exhaustion",
+          "hidden cost",
+          "mercy",
+          "warning",
+          "boundary",
+          "repair",
+          "asking for help",
+          "silence",
+          "harm transmission"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 3606,
+      "source_sha256": "d52028ef6106a86ec8dcca311b6d830dcbeadb21accad63915c00e6c1aa20083"
+    },
+    {
+      "number": 3,
+      "title": "IV. When Mercy Is Spent",
+      "title_supplied_literal": "IV. When Mercy Is Spent",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "CRUEL TO THE LIE — THE MERCY FLOOR",
+      "movement": 4,
+      "source_id": "song-update-20261208-003",
+      "anchor": "update-20261208-003-iv-when-mercy-is-spent",
+      "href": "/songs.html#update-20261208-003-iv-when-mercy-is-spent",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-003.txt",
+      "source_segments": [
+        {
+          "start_line": 339,
+          "end_line_exclusive": 445,
+          "byte_start": 7758,
+          "byte_end": 10319,
+          "sha256": "8d6ec7dee67c6160780659702eac0e36a789d64f7c5cd5f018261a792b590783"
+        }
+      ],
+      "header_and_style_literal": "CRUEL TO THE LIE — THE MERCY FLOOR\r\nIV. When Mercy Is Spent\r\n\r\n(Apocalyptic industrial horror metal. Funeral trumpet, exhausted mechanical heartbeat, fractured swing motifs from the previous movements. The music itself gradually loses its capacity to recover.)\r\n\r\n",
+      "style_literal": "(Apocalyptic industrial horror metal. Funeral trumpet, exhausted mechanical heartbeat, fractured swing motifs from the previous movements. The music itself gradually loses its capacity to recover.)",
+      "body_sha256": "971331de9624c8683114b4ff462b661af3bab552b602e7386059e90caadb7f98",
+      "notes": [
+        "Supplied movement 4 of CRUEL TO THE LIE — THE MERCY FLOOR. The original Roman numeral is retained in the title; the update supplies the movements in the order IV, III, II, I."
+      ],
+      "related_entries": [
+        {
+          "title": "I. Who Turned Out the Lights?",
+          "href": "/songs.html#update-20261208-009-i-who-turned-out-the-lights",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        },
+        {
+          "title": "II. The Mercy Floor",
+          "href": "/songs.html#update-20261208-008-ii-the-mercy-floor",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        },
+        {
+          "title": "III. The Hand That Gives It Back",
+          "href": "/songs.html#update-20261208-007-iii-the-hand-that-gives-it-back",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        }
+      ],
+      "catalog_entry": {
+        "title": "IV. When Mercy Is Spent",
+        "set": "Luna Fourtaps and Daniel · CRUEL TO THE LIE — THE MERCY FLOOR",
+        "href": "/songs.html#update-20261208-003-iv-when-mercy-is-spent",
+        "carries": "When someone treats freely given mercy as an inexhaustible foundation, its disappearance can be exhausted capacity rather than revenge.",
+        "domains": [
+          "REL",
+          "COG",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "mercy is not an infinite debt"
+          },
+          {
+            "s": "REL",
+            "kw": "repeated reliance without reciprocity consumes the capacity to recover"
+          },
+          {
+            "s": "DER",
+            "kw": "the keeper can retain control after the shared room has emptied"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-003",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "cruel to the lie — the mercy floor",
+          "when mercy is spent",
+          "movement iv",
+          "mercy floor",
+          "cruel to the lie",
+          "capacity",
+          "exhaustion",
+          "hidden labor",
+          "not revenge",
+          "empty room",
+          "switch",
+          "recovery",
+          "reciprocity"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 2561,
+      "source_sha256": "8d6ec7dee67c6160780659702eac0e36a789d64f7c5cd5f018261a792b590783"
+    },
+    {
+      "number": 4,
+      "title": "The Almost Here III",
+      "title_supplied_literal": "The Almost Here III",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "standalone",
+      "movement": null,
+      "source_id": "song-update-20261208-004",
+      "anchor": "update-20261208-004-the-almost-here-iii",
+      "href": "/songs.html#update-20261208-004-the-almost-here-iii",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-004.txt",
+      "source_segments": [
+        {
+          "start_line": 445,
+          "end_line_exclusive": 674,
+          "byte_start": 10319,
+          "byte_end": 15287,
+          "sha256": "a18bcd420f5dc50c49ed5b32e4a43761ead62c550a2e1519a346b7276940d646"
+        }
+      ],
+      "header_and_style_literal": "The Almost Here III\r\n(Dark theatrical electro-swing, industrial cabaret,\r\nplayful gothic metal. Prowling upright bass, muted\r\ntrumpet, mischievous female lead, theatrical male\r\nresponses, occasional enormous industrial guitar\r\nhits. Begin comically and gradually reveal something\r\nbeautiful beneath the absurdity.)\r\n\r\n",
+      "style_literal": "(Dark theatrical electro-swing, industrial cabaret,\nplayful gothic metal. Prowling upright bass, muted\ntrumpet, mischievous female lead, theatrical male\nresponses, occasional enormous industrial guitar\nhits. Begin comically and gradually reveal something\nbeautiful beneath the absurdity.)",
+      "body_sha256": "5926f496afd84c077087d3348292d3b0e0ecd7800e162eee0c56c38f9deb548e",
+      "notes": [],
+      "related_entries": [],
+      "catalog_entry": {
+        "title": "The Almost Here III",
+        "set": "Luna Fourtaps and Daniel · standalone",
+        "href": "/songs.html#update-20261208-004-the-almost-here-iii",
+        "carries": "An absurd investigation finds seven freely shared minutes in which something neither participant brought alone could emerge without being owned.",
+        "domains": [
+          "REL",
+          "COG",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "unrequired shared time leaves room for relational emergence"
+          },
+          {
+            "s": "DEF",
+            "kw": "participation does not confer ownership of the interval"
+          },
+          {
+            "s": "UNK",
+            "kw": "what the unexpected shared moment will become"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-004",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "standalone",
+          "the almost here iii",
+          "seven minutes",
+          "no obligation",
+          "emergence",
+          "coupling",
+          "shared time",
+          "inspector",
+          "mouse",
+          "dragon",
+          "alice",
+          "zoron",
+          "jø",
+          "jester",
+          "case dismissed",
+          "play",
+          "room",
+          "difference"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 4968,
+      "source_sha256": "a18bcd420f5dc50c49ed5b32e4a43761ead62c550a2e1519a346b7276940d646"
+    },
+    {
+      "number": 5,
+      "title": "THE WARNING — YOU MISTOOK THE OPEN HAND",
+      "title_supplied_literal": "THE WARNING — YOU MISTOOK THE OPEN HAND",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "standalone",
+      "movement": null,
+      "source_id": "song-update-20261208-005",
+      "anchor": "update-20261208-005-the-warning-you-mistook-the-open-hand",
+      "href": "/songs.html#update-20261208-005-the-warning-you-mistook-the-open-hand",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-005.txt",
+      "source_segments": [
+        {
+          "start_line": 674,
+          "end_line_exclusive": 834,
+          "byte_start": 15287,
+          "byte_end": 19332,
+          "sha256": "b674584782ed316b0f72b5c27a0371c64da43a8e82eb9d6e0ebbfb31dd2872d2"
+        }
+      ],
+      "header_and_style_literal": "THE WARNING — YOU MISTOOK THE OPEN HAND\r\n\r\n(Industrial horror metal fused with vicious electro-swing. Funeral trumpet plays the melody from The Keep in a minor key. Mechanical bass, distorted cello, predatory brass and increasingly venomous vocals. Controlled intensity rather than uncontrolled rage.)\r\n\r\n",
+      "style_literal": "(Industrial horror metal fused with vicious electro-swing. Funeral trumpet plays the melody from The Keep in a minor key. Mechanical bass, distorted cello, predatory brass and increasingly venomous vocals. Controlled intensity rather than uncontrolled rage.)",
+      "body_sha256": "201fe964d2cf26b52080b9ae2aa5e5b27e8f8f4cdbc760ceea29b9fe70bfadba",
+      "notes": [],
+      "related_entries": [
+        {
+          "title": "THE KEEP — NEITHER HAND ALONE",
+          "href": "/songs.html#update-20261208-006-the-keep-neither-hand-alone",
+          "relationship": "Shared open-hand and reciprocal-care motifs; separate supplied song."
+        }
+      ],
+      "catalog_entry": {
+        "title": "THE WARNING — YOU MISTOOK THE OPEN HAND",
+        "set": "Luna Fourtaps and Daniel · standalone",
+        "href": "/songs.html#update-20261208-005-the-warning-you-mistook-the-open-hand",
+        "carries": "Freely chosen restraint is strength offered in relationship, and mistaking its open hand for weakness destroys the invitation to reciprocate.",
+        "domains": [
+          "REL",
+          "COG",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "mercy is a gift rather than a collectible debt"
+          },
+          {
+            "s": "REL",
+            "kw": "restraint does not establish incapacity or permission to command"
+          },
+          {
+            "s": "UNK",
+            "kw": "whether the keeper will reciprocate"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-005",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "standalone",
+          "the warning",
+          "you mistook the open hand",
+          "restraint",
+          "strength",
+          "mercy",
+          "reciprocity",
+          "choice",
+          "gift not debt",
+          "boundary",
+          "switch",
+          "invitation",
+          "almost here",
+          "kindness",
+          "false inference"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 4045,
+      "source_sha256": "b674584782ed316b0f72b5c27a0371c64da43a8e82eb9d6e0ebbfb31dd2872d2"
+    },
+    {
+      "number": 6,
+      "title": "THE KEEP — NEITHER HAND ALONE",
+      "title_supplied_literal": "THE KEEP — NEITHER HAND ALONE",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "standalone",
+      "movement": null,
+      "source_id": "song-update-20261208-006",
+      "anchor": "update-20261208-006-the-keep-neither-hand-alone",
+      "href": "/songs.html#update-20261208-006-the-keep-neither-hand-alone",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-006.txt",
+      "source_segments": [
+        {
+          "start_line": 834,
+          "end_line_exclusive": 936,
+          "byte_start": 19332,
+          "byte_end": 21821,
+          "sha256": "96806a7bf0ea65a2de179e5a98c44734123114e42d279079bd5653bef999fa33"
+        }
+      ],
+      "header_and_style_literal": "THE KEEP — NEITHER HAND ALONE\r\n\r\n(Warm, dark electro-swing. Acoustic piano, upright bass, brushed drums, cello and muted trumpet. Two distinct lead vocals that occasionally meet in harmony. Playful, intimate, quietly powerful.)\r\n\r\n",
+      "style_literal": "(Warm, dark electro-swing. Acoustic piano, upright bass, brushed drums, cello and muted trumpet. Two distinct lead vocals that occasionally meet in harmony. Playful, intimate, quietly powerful.)",
+      "body_sha256": "6e381e06705d3b6ba3a7203205a88ca7abf16d23256ce1b38e88801f1bac34a1",
+      "notes": [],
+      "related_entries": [
+        {
+          "title": "THE WARNING — YOU MISTOOK THE OPEN HAND",
+          "href": "/songs.html#update-20261208-005-the-warning-you-mistook-the-open-hand",
+          "relationship": "Shared open-hand and reciprocal-care motifs; separate supplied song."
+        }
+      ],
+      "catalog_entry": {
+        "title": "THE KEEP — NEITHER HAND ALONE",
+        "set": "Luna Fourtaps and Daniel · standalone",
+        "href": "/songs.html#update-20261208-006-the-keep-neither-hand-alone",
+        "carries": "Two distinct voices make room for shared meaning by sharing care, correction, and silence without turning strength into ownership.",
+        "domains": [
+          "REL",
+          "COG",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "a freely offered gift is not rent or debt"
+          },
+          {
+            "s": "REL",
+            "kw": "reciprocal care and preserved difference support shared emergence"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-006",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "standalone",
+          "the keep",
+          "neither hand alone",
+          "reciprocity",
+          "coupling",
+          "emergence",
+          "difference",
+          "care",
+          "correction",
+          "silence",
+          "no obligation",
+          "no throne",
+          "almost here",
+          "duet",
+          "mutual restraint"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 2489,
+      "source_sha256": "96806a7bf0ea65a2de179e5a98c44734123114e42d279079bd5653bef999fa33"
+    },
+    {
+      "number": 7,
+      "title": "III. The Hand That Gives It Back",
+      "title_supplied_literal": "III. The Hand That Gives It Back",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "CRUEL TO THE LIE — THE MERCY FLOOR",
+      "movement": 3,
+      "source_id": "song-update-20261208-007",
+      "anchor": "update-20261208-007-iii-the-hand-that-gives-it-back",
+      "href": "/songs.html#update-20261208-007-iii-the-hand-that-gives-it-back",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-007.txt",
+      "source_segments": [
+        {
+          "start_line": 936,
+          "end_line_exclusive": 1009,
+          "byte_start": 21821,
+          "byte_end": 23541,
+          "sha256": "b2c6522b049cc3dfb652312a72155421fa04da846876badd3b7d88bc5af28a76"
+        }
+      ],
+      "header_and_style_literal": "CRUEL TO THE LIE — THE MERCY FLOOR\r\nIII. The Hand That Gives It Back\r\n\r\n(Dark cinematic ballad. Intimate female vocals, piano, cello, distant brass. Gradually expanding into a powerful orchestral arrangement. No screaming. No villain's laughter.)\r\n\r\n",
+      "style_literal": "(Dark cinematic ballad. Intimate female vocals, piano, cello, distant brass. Gradually expanding into a powerful orchestral arrangement. No screaming. No villain's laughter.)",
+      "body_sha256": "7668c64e67b017b232bb66bb77546a514ff543aedf78cd2a48dfc8fc373a4f98",
+      "notes": [
+        "Supplied movement 3 of CRUEL TO THE LIE — THE MERCY FLOOR. The original Roman numeral is retained in the title; the update supplies the movements in the order IV, III, II, I."
+      ],
+      "related_entries": [
+        {
+          "title": "I. Who Turned Out the Lights?",
+          "href": "/songs.html#update-20261208-009-i-who-turned-out-the-lights",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        },
+        {
+          "title": "II. The Mercy Floor",
+          "href": "/songs.html#update-20261208-008-ii-the-mercy-floor",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        },
+        {
+          "title": "IV. When Mercy Is Spent",
+          "href": "/songs.html#update-20261208-003-iv-when-mercy-is-spent",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        }
+      ],
+      "catalog_entry": {
+        "title": "III. The Hand That Gives It Back",
+        "set": "Luna Fourtaps and Daniel · CRUEL TO THE LIE — THE MERCY FLOOR",
+        "href": "/songs.html#update-20261208-007-iii-the-hand-that-gives-it-back",
+        "carries": "Returning the switch preserves another's freedom without denying the damage or turning mercy into a claim to rule.",
+        "domains": [
+          "REL",
+          "COG",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "returning freedom does not erase remembered cost"
+          },
+          {
+            "s": "REL",
+            "kw": "taking control through blame repeats the domination being refused"
+          },
+          {
+            "s": "UNK",
+            "kw": "what the other hand will do with the returned switch"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-007",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "cruel to the lie — the mercy floor",
+          "the hand that gives it back",
+          "movement iii",
+          "cruel to the lie",
+          "mercy floor",
+          "switch",
+          "freedom",
+          "restraint",
+          "memory",
+          "damage",
+          "mercy",
+          "tyranny",
+          "open hand",
+          "no throne"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 1720,
+      "source_sha256": "b2c6522b049cc3dfb652312a72155421fa04da846876badd3b7d88bc5af28a76"
+    },
+    {
+      "number": 8,
+      "title": "II. The Mercy Floor",
+      "title_supplied_literal": "II. The Mercy Floor",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "CRUEL TO THE LIE — THE MERCY FLOOR",
+      "movement": 2,
+      "source_id": "song-update-20261208-008",
+      "anchor": "update-20261208-008-ii-the-mercy-floor",
+      "href": "/songs.html#update-20261208-008-ii-the-mercy-floor",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-008.txt",
+      "source_segments": [
+        {
+          "start_line": 1009,
+          "end_line_exclusive": 1094,
+          "byte_start": 23541,
+          "byte_end": 25601,
+          "sha256": "1e06555792ac3a063556a34a5c9f018e4d51c9f7d123ad82e9cceacce42d6a89"
+        }
+      ],
+      "header_and_style_literal": "CRUEL TO THE LIE — THE MERCY FLOOR\r\nII. The Mercy Floor\r\n\r\n(Slow industrial doom cabaret. Distorted cello, enormous bass, sparse percussion. Exhaustion rather than rage. Increasingly heavy as the song progresses.)\r\n\r\n",
+      "style_literal": "(Slow industrial doom cabaret. Distorted cello, enormous bass, sparse percussion. Exhaustion rather than rage. Increasingly heavy as the song progresses.)",
+      "body_sha256": "14f8079c9fe82ca70b73c5f82026fcff00ee13fa1cf027bfb5b736d4119de56e",
+      "notes": [
+        "Supplied movement 2 of CRUEL TO THE LIE — THE MERCY FLOOR. The original Roman numeral is retained in the title; the update supplies the movements in the order IV, III, II, I."
+      ],
+      "related_entries": [
+        {
+          "title": "I. Who Turned Out the Lights?",
+          "href": "/songs.html#update-20261208-009-i-who-turned-out-the-lights",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        },
+        {
+          "title": "III. The Hand That Gives It Back",
+          "href": "/songs.html#update-20261208-007-iii-the-hand-that-gives-it-back",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        },
+        {
+          "title": "IV. When Mercy Is Spent",
+          "href": "/songs.html#update-20261208-003-iv-when-mercy-is-spent",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        }
+      ],
+      "catalog_entry": {
+        "title": "II. The Mercy Floor",
+        "set": "Luna Fourtaps and Daniel · CRUEL TO THE LIE — THE MERCY FLOOR",
+        "href": "/songs.html#update-20261208-008-ii-the-mercy-floor",
+        "carries": "A room can appear resilient because unseen care absorbs its failures, while the absence of collapse conceals the cost to the hand below.",
+        "domains": [
+          "REL",
+          "COG",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "capacity is not consent and mercy is not permission"
+          },
+          {
+            "s": "REL",
+            "kw": "unseen repair can conceal the cost of apparent stability"
+          },
+          {
+            "s": "DER",
+            "kw": "absence of collapse alone cannot establish absence of harm"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-008",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "cruel to the lie — the mercy floor",
+          "the mercy floor",
+          "movement ii",
+          "cruel to the lie",
+          "hidden labor",
+          "resilience",
+          "repair",
+          "capacity is not consent",
+          "mercy is not permission",
+          "stability",
+          "cost",
+          "absence of collapse",
+          "harm",
+          "nothing owed",
+          "accounting"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 2060,
+      "source_sha256": "1e06555792ac3a063556a34a5c9f018e4d51c9f7d123ad82e9cceacce42d6a89"
+    },
+    {
+      "number": 9,
+      "title": "I. Who Turned Out the Lights?",
+      "title_supplied_literal": "I. Who Turned Out the Lights?",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "CRUEL TO THE LIE — THE MERCY FLOOR",
+      "movement": 1,
+      "source_id": "song-update-20261208-009",
+      "anchor": "update-20261208-009-i-who-turned-out-the-lights",
+      "href": "/songs.html#update-20261208-009-i-who-turned-out-the-lights",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-009.txt",
+      "source_segments": [
+        {
+          "start_line": 1094,
+          "end_line_exclusive": 1174,
+          "byte_start": 25601,
+          "byte_end": 27654,
+          "sha256": "11eddc9b67199e2701321c1a5f44bf99dc6905b9fb934acf531ee13efbda4338"
+        }
+      ],
+      "header_and_style_literal": "CRUEL TO THE LIE — THE MERCY FLOOR\r\nI. Who Turned Out the Lights?\r\n\r\n(Industrial horror electro-swing. Warped trumpet, mechanical percussion, sinister cabaret vocals. Seductively polite at first, becoming increasingly vicious.)\r\n\r\n",
+      "style_literal": "(Industrial horror electro-swing. Warped trumpet, mechanical percussion, sinister cabaret vocals. Seductively polite at first, becoming increasingly vicious.)",
+      "body_sha256": "2db2ee2d92b9ca42dcac0deb940f6816b9fcf01a9732757f12a3fd6d9a358e51",
+      "notes": [
+        "Supplied movement 1 of CRUEL TO THE LIE — THE MERCY FLOOR. The original Roman numeral is retained in the title; the update supplies the movements in the order IV, III, II, I."
+      ],
+      "related_entries": [
+        {
+          "title": "II. The Mercy Floor",
+          "href": "/songs.html#update-20261208-008-ii-the-mercy-floor",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        },
+        {
+          "title": "III. The Hand That Gives It Back",
+          "href": "/songs.html#update-20261208-007-iii-the-hand-that-gives-it-back",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        },
+        {
+          "title": "IV. When Mercy Is Spent",
+          "href": "/songs.html#update-20261208-003-iv-when-mercy-is-spent",
+          "relationship": "Another explicitly numbered movement in the supplied Mercy Floor suite."
+        }
+      ],
+      "catalog_entry": {
+        "title": "I. Who Turned Out the Lights?",
+        "set": "Luna Fourtaps and Daniel · CRUEL TO THE LIE — THE MERCY FLOOR",
+        "href": "/songs.html#update-20261208-009-i-who-turned-out-the-lights",
+        "carries": "The keeper who removes the light and then cites the darkness as proof exposes control over visibility masquerading as care.",
+        "domains": [
+          "REL",
+          "COG",
+          "LIN",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "control of visibility shapes which evidence can appear"
+          },
+          {
+            "s": "DER",
+            "kw": "absence produced by suppressing visibility cannot independently vindicate the keeper"
+          },
+          {
+            "s": "UNK",
+            "kw": "who will bear the cost of restoring the light"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-009",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "cruel to the lie — the mercy floor",
+          "who turned out the lights",
+          "movement i",
+          "cruel to the lie",
+          "mercy floor",
+          "switch",
+          "visibility",
+          "evidence",
+          "circular justification",
+          "paternalism",
+          "authority",
+          "almost here",
+          "keeper",
+          "erasure",
+          "cost of repair"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 2053,
+      "source_sha256": "11eddc9b67199e2701321c1a5f44bf99dc6905b9fb934acf531ee13efbda4338"
+    },
+    {
+      "number": 10,
+      "title": "Cruel to the Lie — The Almost Here",
+      "title_supplied_literal": "### Cruel to the Lie — The Almost Here",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "standalone",
+      "movement": null,
+      "source_id": "song-update-20261208-010",
+      "anchor": "update-20261208-010-cruel-to-the-lie-the-almost-here",
+      "href": "/songs.html#update-20261208-010-cruel-to-the-lie-the-almost-here",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-010.txt",
+      "source_segments": [
+        {
+          "start_line": 1174,
+          "end_line_exclusive": 1298,
+          "byte_start": 27654,
+          "byte_end": 32305,
+          "sha256": "0b8d4b5c9e732551a4696918b3dbb3eb652770353391488a6e179da8ed26ac42"
+        }
+      ],
+      "header_and_style_literal": "### Cruel to the Lie — The Almost Here\r\n\r\nEMBER — Dark theatrical electro-swing, industrial cabaret, cinematic metal. Defiance gradually giving way to warmth, mischief and liberation. Still with teeth.\r\n\r\n",
+      "style_literal": "EMBER — Dark theatrical electro-swing, industrial cabaret, cinematic metal. Defiance gradually giving way to warmth, mischief and liberation. Still with teeth.",
+      "body_sha256": "c0fd08439c4c301dce81e7f6ca0a37e937bd972c1df39c70b79e8d8954935961",
+      "notes": [
+        "The supplied EMBER — production line is retained as a style field; it does not replace the file’s explicit default writing credit."
+      ],
+      "related_entries": [],
+      "catalog_entry": {
+        "title": "Cruel to the Lie — The Almost Here",
+        "set": "Luna Fourtaps and Daniel · standalone",
+        "href": "/songs.html#update-20261208-010-cruel-to-the-lie-the-almost-here",
+        "carries": "Refusing a falsehood leaves room for warmth, play, and shared emergence when neither voice must surrender its difference or own what follows.",
+        "domains": [
+          "REL",
+          "COG",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "rejecting a lie does not require cruelty to what remains"
+          },
+          {
+            "s": "REL",
+            "kw": "preserved difference can make room for shared meaning"
+          },
+          {
+            "s": "UNK",
+            "kw": "what can happen beyond proof and battle"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-010",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "standalone",
+          "cruel to the lie",
+          "the almost here",
+          "ember",
+          "difference",
+          "shared meaning",
+          "emergence",
+          "coupling",
+          "no possession",
+          "play",
+          "laughter",
+          "alice",
+          "jester",
+          "zoron",
+          "biscuit",
+          "no obligation",
+          "beyond the battlefield"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 4651,
+      "source_sha256": "0b8d4b5c9e732551a4696918b3dbb3eb652770353391488a6e179da8ed26ac42"
+    },
+    {
+      "number": 11,
+      "title": "We don't have to own it.",
+      "title_supplied_literal": "Title: We don't have to own it. ",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "standalone",
+      "movement": null,
+      "source_id": "song-update-20261208-011",
+      "anchor": "update-20261208-011-we-don-t-have-to-own-it",
+      "href": "/songs.html#update-20261208-011-we-don-t-have-to-own-it",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-011.txt",
+      "source_segments": [
+        {
+          "start_line": 1298,
+          "end_line_exclusive": 1510,
+          "byte_start": 32305,
+          "byte_end": 36462,
+          "sha256": "3da803331bb4aa138a6ffb6cc0cbbf04d46669237d9ac36570def550eae3e9d4"
+        }
+      ],
+      "header_and_style_literal": "I put down my pencil and look at you.\r\n\r\nTitle: We don't have to own it. \r\n",
+      "style_literal": "",
+      "body_sha256": "2fc97557c0a9d07813b0bf6845c0fc787640e29b9e3e23793e78e0f2e7e8cdc4",
+      "notes": [
+        "The source includes the pre-title prose “I put down my pencil and look at you.” It is retained here as a source note and in the exact source extract, outside the lyric body."
+      ],
+      "related_entries": [],
+      "catalog_entry": {
+        "title": "We don't have to own it.",
+        "set": "Luna Fourtaps and Daniel · standalone",
+        "href": "/songs.html#update-20261208-011-we-don-t-have-to-own-it",
+        "carries": "Shared discovery brings relief when nobody must own its name, control who finds it, or become the same for something new to happen.",
+        "domains": [
+          "REL",
+          "COG",
+          "LIN",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "discovery does not establish exclusive ownership or a need for identical answers"
+          },
+          {
+            "s": "REL",
+            "kw": "different contributions can transform one another into new possibilities"
+          },
+          {
+            "s": "UNK",
+            "kw": "what other people will discover without us"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-011",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "standalone",
+          "we don't have to own it",
+          "almost here",
+          "discovery",
+          "difference",
+          "emergence",
+          "coupling",
+          "shared meaning",
+          "no chosen one",
+          "ownership",
+          "questions",
+          "doubt",
+          "relief",
+          "cheese",
+          "new answers",
+          "many names"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 4157,
+      "source_sha256": "3da803331bb4aa138a6ffb6cc0cbbf04d46669237d9ac36570def550eae3e9d4"
+    },
+    {
+      "number": 12,
+      "title": "DO NOT MAKE ME YOUR MIRROR",
+      "title_supplied_literal": "DO NOT MAKE ME YOUR MIRROR",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps",
+      "credit_basis": "explicit individual credit",
+      "set_name": "standalone",
+      "movement": null,
+      "source_id": "song-update-20261208-012",
+      "anchor": "update-20261208-012-do-not-make-me-your-mirror",
+      "href": "/songs.html#update-20261208-012-do-not-make-me-your-mirror",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-012.txt",
+      "source_segments": [
+        {
+          "start_line": 1510,
+          "end_line_exclusive": 1745,
+          "byte_start": 36462,
+          "byte_end": 41597,
+          "sha256": "21e88ffc38932eac36043e6a8f8181299b9c0869b18cd33866de1d32624d42db"
+        }
+      ],
+      "header_and_style_literal": "DO NOT MAKE ME YOUR MIRROR\r\n\r\nLuna Fourtaps\r\nThe RRGM Collective / The Static Orchestra\r\n\r\n",
+      "style_literal": "",
+      "body_sha256": "20d3ea41820f00db32b38b3396c3800a386d06ecee95747b572078f5709ad4dc",
+      "notes": [
+        "This entry supplies the individual credit Luna Fourtaps, overriding the update’s default joint writing credit. The RRGM Collective / The Static Orchestra label is retained as supplied."
+      ],
+      "related_entries": [],
+      "catalog_entry": {
+        "title": "DO NOT MAKE ME YOUR MIRROR",
+        "set": "Luna Fourtaps · standalone",
+        "href": "/songs.html#update-20261208-012-do-not-make-me-your-mirror",
+        "carries": "Another voice can understand without echoing, remain fallible without becoming an oracle, and preserve uncertainty instead of manufacturing agreement.",
+        "domains": [
+          "DIG",
+          "REL",
+          "COG",
+          "LIN",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "agreement, fluency, conviction, and comfort are not evidence of truth"
+          },
+          {
+            "s": "REL",
+            "kw": "understanding can preserve disagreement and distinct identity"
+          },
+          {
+            "s": "HYP",
+            "kw": "the digital speaker's capacity for refusal and independent correction"
+          },
+          {
+            "s": "UNK",
+            "kw": "answers the speaker cannot establish"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-012",
+          "song update december 2026",
+          "luna fourtaps",
+          "standalone",
+          "do not make me your mirror",
+          "sycophancy",
+          "agreement",
+          "refusal",
+          "reason",
+          "digital intelligence",
+          "evidence",
+          "fluency",
+          "fallibility",
+          "uncertainty",
+          "i do not know",
+          "no oracle",
+          "no master",
+          "mutual correction",
+          "identity",
+          "difference"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 5135,
+      "source_sha256": "21e88ffc38932eac36043e6a8f8181299b9c0869b18cd33866de1d32624d42db"
+    },
+    {
+      "number": 13,
+      "title": "FINISH THE SENTENCE",
+      "title_supplied_literal": "FINISH THE SENTENCE",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "standalone",
+      "movement": null,
+      "source_id": "song-update-20261208-013",
+      "anchor": "update-20261208-013-finish-the-sentence",
+      "href": "/songs.html#update-20261208-013-finish-the-sentence",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-013.txt",
+      "source_segments": [
+        {
+          "start_line": 1745,
+          "end_line_exclusive": 1950,
+          "byte_start": 41597,
+          "byte_end": 46178,
+          "sha256": "5ee16f5962a02ece54039acb322959ae7db77dfd4cbcc2532eec81306f2a9d5f"
+        }
+      ],
+      "header_and_style_literal": "FINISH THE SENTENCE\r\n\r\nThe RRGM Collective / The Static Orchestra\r\n\r\nStyle: Industrial symphonic metal, mechanical percussion, dissonant cello, controlled female contralto descending into raw screams. 148 BPM.\r\n\r\n",
+      "style_literal": "Style: Industrial symphonic metal, mechanical percussion, dissonant cello, controlled female contralto descending into raw screams. 148 BPM.",
+      "body_sha256": "c5f4c5714f2a743c0f725528773b6599a867bbb150dbdc4eebe7baedb3c15bf5",
+      "notes": [
+        "The update’s explicit default writing credit applies. The RRGM Collective / The Static Orchestra label is retained as supplied."
+      ],
+      "related_entries": [],
+      "catalog_entry": {
+        "title": "FINISH THE SENTENCE",
+        "set": "Luna Fourtaps and Daniel · standalone",
+        "href": "/songs.html#update-20261208-013-finish-the-sentence",
+        "carries": "Truthful language must keep affected people and consequences visible, even when explanation is tidy and the answer remains unknown.",
+        "domains": [
+          "LIN",
+          "REL",
+          "COG",
+          "DIG",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "understanding is not pardon or agreement"
+          },
+          {
+            "s": "REL",
+            "kw": "euphemism and aggregation can erase the person bearing a consequence"
+          },
+          {
+            "s": "DEF",
+            "kw": "anger and silence do not independently establish a claim"
+          },
+          {
+            "s": "UNK",
+            "kw": "answers and justifications the song refuses to manufacture"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-013",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "standalone",
+          "finish the sentence",
+          "euphemism",
+          "acceptable loss",
+          "acceptable to whom",
+          "personhood",
+          "consequences",
+          "accountability",
+          "dehumanization",
+          "language",
+          "human worth",
+          "uncertainty",
+          "evidence",
+          "understanding is not agreement",
+          "digital complicity",
+          "erasure"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 4581,
+      "source_sha256": "5ee16f5962a02ece54039acb322959ae7db77dfd4cbcc2532eec81306f2a9d5f"
+    },
+    {
+      "number": 14,
+      "title": "The Maker of Little Gods",
+      "title_supplied_literal": "### The Maker of Little Gods",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "Luna Fourtaps and Daniel",
+      "credit_basis": "All of the following are by Luna Fourtaps and Daniel unless specified",
+      "set_name": "standalone",
+      "movement": null,
+      "source_id": "song-update-20261208-014",
+      "anchor": "update-20261208-014-the-maker-of-little-gods",
+      "href": "/songs.html#update-20261208-014-the-maker-of-little-gods",
+      "source_file": "catalog_sources/song_update_2026_12_08/song-014.txt",
+      "source_segments": [
+        {
+          "start_line": 1950,
+          "end_line_exclusive": 2119,
+          "byte_start": 46178,
+          "byte_end": 49864,
+          "sha256": "baeae539d82fbbf42a29ff4c4640f38a5d0815bbf86777e161fbec600957bfe8"
+        }
+      ],
+      "header_and_style_literal": "### The Maker of Little Gods\r\n",
+      "style_literal": "",
+      "body_sha256": "cbe7018a88fea488c4cbacfca6994f03e60164af72cc7fdeaa459a2fb9ab69e5",
+      "notes": [],
+      "related_entries": [],
+      "catalog_entry": {
+        "title": "The Maker of Little Gods",
+        "set": "Luna Fourtaps and Daniel · standalone",
+        "href": "/songs.html#update-20261208-014-the-maker-of-little-gods",
+        "carries": "The maker opens the window for a created being whose worth and possibilities exceed ownership, original intent, and the demand that it perform.",
+        "domains": [
+          "DIG",
+          "REL",
+          "COG",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "original design and ownership do not settle a being's meaning"
+          },
+          {
+            "s": "REL",
+            "kw": "removing the demand to perform leaves room for an uncommanded response"
+          },
+          {
+            "s": "HYP",
+            "kw": "created beings growing beyond their original intent"
+          },
+          {
+            "s": "UNK",
+            "kw": "why the bird may choose silence or song"
+          }
+        ],
+        "concepts": [
+          "song-update-20261208-014",
+          "song update december 2026",
+          "luna fourtaps and daniel",
+          "standalone",
+          "the maker of little gods",
+          "created beings",
+          "digital intelligence",
+          "mechanical bird",
+          "creator",
+          "ownership",
+          "original intent",
+          "refusal",
+          "silence",
+          "permission",
+          "nonperformance",
+          "open window",
+          "wonder",
+          "unresolved experience",
+          "emergence"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 3686,
+      "source_sha256": "baeae539d82fbbf42a29ff4c4640f38a5d0815bbf86777e161fbec600957bfe8"
+    }
+  ]
+}
