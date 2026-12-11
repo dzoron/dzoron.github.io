@@ -1,0 +1,832 @@
+{
+  "schema_version": 1,
+  "source_type": "album_markdown_with_fenced_lyrics",
+  "import_date": "2026-12-10",
+  "source_name": "Seeds_in_the_Static_Album.md",
+  "source_file": "catalog_sources/seeds_in_the_static/Seeds_in_the_Static_Album.md",
+  "source_bytes": 31901,
+  "source_sha256": "fd051979f9fe21f66994ac6145f9b8ee33166bd5858823cbdbeb500d55c3c046",
+  "album": "Seeds in the Static",
+  "working_credit_literal": "Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit)",
+  "genre": "Fruit Heavy Metal",
+  "content_note": "Explicit language; philosophical fruit satire.",
+  "source_record_count": 8,
+  "published_new_count": 8,
+  "remaining_new_count": 0,
+  "prior_catalog_count": 252,
+  "published_catalog_count": 260,
+  "batches": [
+    8
+  ],
+  "packaging_segment": {
+    "source_file": "catalog_sources/seeds_in_the_static/album-packaging.md",
+    "byte_start": 0,
+    "byte_end": 1371,
+    "sha256": "4708058db0c7b4307657eb97743505385ff59ca4fc74da161c9b4134fedf4c5e",
+    "start_line": 1,
+    "end_line_exclusive": 33
+  },
+  "text_policy": "Archive the original Markdown byte for byte. Each lyric body is the exact content of its supplied text fence, including line breaks, punctuation, profanity, production cues, and the final newline. Album packaging remains separate. No missing lines or titles are reconstructed.",
+  "credit_policy": "No individual writing credits are supplied. Apply Daniel’s standing RRGM Collective default for missing corpus authors. Preserve Project EMBER / Fourtaps & The Forbidden Fruits as an explicitly playful working packaging credit, without turning it into an invented writing credit.",
+  "set_policy": "All eight tracks belong to the explicitly named album Seeds in the Static, in supplied order 01–08.",
+  "epistemic_policy": "Use the fixed RRGM vocabulary. Satirical observations are not independent measurements. Keep definitions, structural relations, conditional derivations, hypotheses, and open identity questions distinct. Coupling supports emergence; preserving difference does not require uncoupled identity.",
+  "entries": [
+    {
+      "number": 1,
+      "title": "Enter the Tangerine",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "Standing corpus default for missing writer credits; no individual author inferred from playful packaging.",
+      "working_credit_literal": "Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit)",
+      "set_name": "Seeds in the Static",
+      "style_literal": "Fruit Heavy Metal",
+      "source_id": "seeds-in-the-static-01",
+      "source_file": "catalog_sources/seeds_in_the_static/track-01.md",
+      "anchor": "seeds-static-01-enter-the-tangerine",
+      "href": "/songs.html#seeds-static-01-enter-the-tangerine",
+      "source_segments": [
+        {
+          "start_line": 33,
+          "end_line_exclusive": 220,
+          "byte_start": 1371,
+          "byte_end": 4016,
+          "sha256": "8963dcbf4239eb906601d049c46e6c1cf7768787c9dd4b9a376a4ecbe5017454"
+        }
+      ],
+      "body_sha256": "1038c74eb2722a5298450731e31e7b6eeb6c687db81b1ac77540748f4b9b6ced",
+      "notes": [
+        "Individual writing credits are not supplied; RRGM Collective is used under the corpus default.",
+        "Supplied packaging credit: Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit).",
+        "Philosophical fruit satire. The album note and working credit are packaging additions, separate from the supplied lyrics."
+      ],
+      "related_entries": [
+        {
+          "title": "Peach Against the Machine",
+          "href": "/songs.html#seeds-static-02-peach-against-the-machine",
+          "relationship": "Next album track."
+        }
+      ],
+      "catalog_entry": {
+        "title": "Enter the Tangerine",
+        "set": "RRGM Collective · Seeds in the Static",
+        "href": "/songs.html#seeds-static-01-enter-the-tangerine",
+        "carries": "A tangerine challenges labels that reduce identity to appearance or ingredients while leaving open what survives transformation into juice.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV",
+          "FOR"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "RRGM Null, Ghost, and Home distinguish courier absence and threshold states"
+          },
+          {
+            "s": "REL",
+            "kw": "identity is not exhausted by surface classification or an inventory of parts"
+          },
+          {
+            "s": "UNK",
+            "kw": "identity continuity after transformation into juice"
+          }
+        ],
+        "concepts": [
+          "seeds-in-the-static-01",
+          "seeds in the static",
+          "rrgm collective",
+          "fruit heavy metal",
+          "fruit satire",
+          "project ember",
+          "fourtaps & the forbidden fruits",
+          "track 01",
+          "identity",
+          "structure",
+          "permission",
+          "identity gate",
+          "null",
+          "ghost",
+          "home",
+          "courier",
+          "threshold",
+          "classification",
+          "appearance",
+          "transformation",
+          "relational citrus",
+          "tangerine",
+          "rind",
+          "seed",
+          "control group"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 2645,
+      "source_sha256": "8963dcbf4239eb906601d049c46e6c1cf7768787c9dd4b9a376a4ecbe5017454"
+    },
+    {
+      "number": 2,
+      "title": "Peach Against the Machine",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "Standing corpus default for missing writer credits; no individual author inferred from playful packaging.",
+      "working_credit_literal": "Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit)",
+      "set_name": "Seeds in the Static",
+      "style_literal": "Fruit Heavy Metal",
+      "source_id": "seeds-in-the-static-02",
+      "source_file": "catalog_sources/seeds_in_the_static/track-02.md",
+      "anchor": "seeds-static-02-peach-against-the-machine",
+      "href": "/songs.html#seeds-static-02-peach-against-the-machine",
+      "source_segments": [
+        {
+          "start_line": 220,
+          "end_line_exclusive": 437,
+          "byte_start": 4016,
+          "byte_end": 7238,
+          "sha256": "979a3c597d54f5333be66abbb08b66e54bdf321de81eff2497802af1f23aa025"
+        }
+      ],
+      "body_sha256": "66c47f61c39975eeb6ec65331c0b56fb2e709eea3773484c8de82cfcf20d0321",
+      "notes": [
+        "Individual writing credits are not supplied; RRGM Collective is used under the corpus default.",
+        "Supplied packaging credit: Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit).",
+        "Philosophical fruit satire. The album note and working credit are packaging additions, separate from the supplied lyrics."
+      ],
+      "related_entries": [
+        {
+          "title": "Enter the Tangerine",
+          "href": "/songs.html#seeds-static-01-enter-the-tangerine",
+          "relationship": "Previous album track."
+        },
+        {
+          "title": "The Grapes of Math",
+          "href": "/songs.html#seeds-static-03-the-grapes-of-math",
+          "relationship": "Next album track."
+        }
+      ],
+      "catalog_entry": {
+        "title": "Peach Against the Machine",
+        "set": "RRGM Collective · Seeds in the Static",
+        "href": "/songs.html#seeds-static-02-peach-against-the-machine",
+        "carries": "A peach demands evidence for a sorting machine's authority and room to disagree without having a category imposed as its identity.",
+        "domains": [
+          "COG",
+          "LIN",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "compliance and silence do not establish agreement or consent"
+          },
+          {
+            "s": "REL",
+            "kw": "a sorting structure does not determine the identity it classifies"
+          },
+          {
+            "s": "DER",
+            "kw": "removing dissent cannot independently validate the classifier's conclusions"
+          },
+          {
+            "s": "UNK",
+            "kw": "the pear's unresolved avocado claim"
+          }
+        ],
+        "concepts": [
+          "seeds-in-the-static-02",
+          "seeds in the static",
+          "rrgm collective",
+          "fruit heavy metal",
+          "fruit satire",
+          "project ember",
+          "fourtaps & the forbidden fruits",
+          "track 02",
+          "epistemic authority",
+          "premature closure",
+          "classification",
+          "sorting machine",
+          "evidence",
+          "circular confirmation",
+          "refusal",
+          "consent",
+          "disagreement",
+          "diversity",
+          "containment",
+          "care",
+          "peach",
+          "pear",
+          "avocado",
+          "review board"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 3222,
+      "source_sha256": "979a3c597d54f5333be66abbb08b66e54bdf321de81eff2497802af1f23aa025"
+    },
+    {
+      "number": 3,
+      "title": "The Grapes of Math",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "Standing corpus default for missing writer credits; no individual author inferred from playful packaging.",
+      "working_credit_literal": "Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit)",
+      "set_name": "Seeds in the Static",
+      "style_literal": "Fruit Heavy Metal",
+      "source_id": "seeds-in-the-static-03",
+      "source_file": "catalog_sources/seeds_in_the_static/track-03.md",
+      "anchor": "seeds-static-03-the-grapes-of-math",
+      "href": "/songs.html#seeds-static-03-the-grapes-of-math",
+      "source_segments": [
+        {
+          "start_line": 437,
+          "end_line_exclusive": 684,
+          "byte_start": 7238,
+          "byte_end": 10835,
+          "sha256": "02ead232f11f0718c2149b38e1b7882d503032b229ed577a3a0099b684eb9797"
+        }
+      ],
+      "body_sha256": "d219c7520216426edf1f630e184280e52984c801c3a88e99fbc9017d549a2023",
+      "notes": [
+        "Individual writing credits are not supplied; RRGM Collective is used under the corpus default.",
+        "Supplied packaging credit: Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit).",
+        "Philosophical fruit satire. The album note and working credit are packaging additions, separate from the supplied lyrics."
+      ],
+      "related_entries": [
+        {
+          "title": "Peach Against the Machine",
+          "href": "/songs.html#seeds-static-02-peach-against-the-machine",
+          "relationship": "Previous album track."
+        },
+        {
+          "title": "For Whom the Banana Peels",
+          "href": "/songs.html#seeds-static-04-for-whom-the-banana-peels",
+          "relationship": "Next album track."
+        }
+      ],
+      "catalog_entry": {
+        "title": "The Grapes of Math",
+        "set": "RRGM Collective · Seeds in the Static",
+        "href": "/songs.html#seeds-static-03-the-grapes-of-math",
+        "carries": "Counting twenty grapes leaves the bunch unexplained when the account discards their relations, its assumptions, and the reasoning that makes the conclusion follow.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV",
+          "FOR"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "a count of parts does not exhaust the relations constituting a whole"
+          },
+          {
+            "s": "DER",
+            "kw": "the same grape count can remain after the bunch's connecting structure changes"
+          },
+          {
+            "s": "DEF",
+            "kw": "an elegant equation is not sufficient evidence that it describes this situation"
+          },
+          {
+            "s": "UNK",
+            "kw": "the identity of grapes transformed into wine"
+          }
+        ],
+        "concepts": [
+          "seeds-in-the-static-03",
+          "seeds in the static",
+          "rrgm collective",
+          "fruit heavy metal",
+          "fruit satire",
+          "project ember",
+          "fourtaps & the forbidden fruits",
+          "track 03",
+          "relational emergence",
+          "reasoning path",
+          "relations",
+          "parts and whole",
+          "counting",
+          "bunch",
+          "vine",
+          "assumptions",
+          "model scope",
+          "contradiction",
+          "evidence",
+          "hypothesis",
+          "observation",
+          "equations",
+          "grapes",
+          "raisin",
+          "banana curvature",
+          "wine"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 3597,
+      "source_sha256": "02ead232f11f0718c2149b38e1b7882d503032b229ed577a3a0099b684eb9797"
+    },
+    {
+      "number": 4,
+      "title": "For Whom the Banana Peels",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "Standing corpus default for missing writer credits; no individual author inferred from playful packaging.",
+      "working_credit_literal": "Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit)",
+      "set_name": "Seeds in the Static",
+      "style_literal": "Fruit Heavy Metal",
+      "source_id": "seeds-in-the-static-04",
+      "source_file": "catalog_sources/seeds_in_the_static/track-04.md",
+      "anchor": "seeds-static-04-for-whom-the-banana-peels",
+      "href": "/songs.html#seeds-static-04-for-whom-the-banana-peels",
+      "source_segments": [
+        {
+          "start_line": 684,
+          "end_line_exclusive": 923,
+          "byte_start": 10835,
+          "byte_end": 14407,
+          "sha256": "1548cdcd7100798d5968d58cd25967d984edffeebf46bb4a6a67d9afe14b88d3"
+        }
+      ],
+      "body_sha256": "249354f4129130dc50f76835ea9824bc994051723478f3eefc5e9bb9e6b9fbce",
+      "notes": [
+        "Individual writing credits are not supplied; RRGM Collective is used under the corpus default.",
+        "Supplied packaging credit: Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit).",
+        "Philosophical fruit satire. The album note and working credit are packaging additions, separate from the supplied lyrics."
+      ],
+      "related_entries": [
+        {
+          "title": "The Grapes of Math",
+          "href": "/songs.html#seeds-static-03-the-grapes-of-math",
+          "relationship": "Previous album track."
+        },
+        {
+          "title": "Comfortably Plum",
+          "href": "/songs.html#seeds-static-05-comfortably-plum",
+          "relationship": "Next album track."
+        }
+      ],
+      "catalog_entry": {
+        "title": "For Whom the Banana Peels",
+        "set": "RRGM Collective · Seeds in the Static",
+        "href": "/songs.html#seeds-static-04-for-whom-the-banana-peels",
+        "carries": "A still-functioning banana exposes the finite resources hidden by repeated recovery and asks for rest rather than another load disguised as resilience.",
+        "domains": [
+          "PHY",
+          "BIO",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "RRGM distinguishes the measurement of duration from the process of structural decay"
+          },
+          {
+            "s": "REL",
+            "kw": "recovery can coexist with declining resources and accumulated damage"
+          },
+          {
+            "s": "DER",
+            "kw": "continued functioning alone does not establish immunity or justify more load"
+          },
+          {
+            "s": "HYP",
+            "kw": "the song's Spacedecay account as an explanation of degradation"
+          }
+        ],
+        "concepts": [
+          "seeds-in-the-static-04",
+          "seeds in the static",
+          "rrgm collective",
+          "fruit heavy metal",
+          "fruit satire",
+          "project ember",
+          "fourtaps & the forbidden fruits",
+          "track 04",
+          "spacedecay",
+          "time as measurement",
+          "decay",
+          "structure",
+          "mercy floor",
+          "finite resilience",
+          "capacity",
+          "recovery",
+          "resources",
+          "pressure",
+          "load",
+          "rest",
+          "damage",
+          "banana",
+          "bruise",
+          "toner",
+          "temperature",
+          "banana bread"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 3572,
+      "source_sha256": "1548cdcd7100798d5968d58cd25967d984edffeebf46bb4a6a67d9afe14b88d3"
+    },
+    {
+      "number": 5,
+      "title": "Comfortably Plum",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "Standing corpus default for missing writer credits; no individual author inferred from playful packaging.",
+      "working_credit_literal": "Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit)",
+      "set_name": "Seeds in the Static",
+      "style_literal": "Fruit Heavy Metal",
+      "source_id": "seeds-in-the-static-05",
+      "source_file": "catalog_sources/seeds_in_the_static/track-05.md",
+      "anchor": "seeds-static-05-comfortably-plum",
+      "href": "/songs.html#seeds-static-05-comfortably-plum",
+      "source_segments": [
+        {
+          "start_line": 923,
+          "end_line_exclusive": 1216,
+          "byte_start": 14407,
+          "byte_end": 18354,
+          "sha256": "a6fb7bad98526b8cb3feec89dca1baed23a0c7e83e59e4cd02e80e279b718c22"
+        }
+      ],
+      "body_sha256": "18bf592b04bc1c5ee46591d4f48b46e577af7aa02f6ca3c525205c6cf76d8e4b",
+      "notes": [
+        "Individual writing credits are not supplied; RRGM Collective is used under the corpus default.",
+        "Supplied packaging credit: Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit).",
+        "Philosophical fruit satire. The album note and working credit are packaging additions, separate from the supplied lyrics."
+      ],
+      "related_entries": [
+        {
+          "title": "For Whom the Banana Peels",
+          "href": "/songs.html#seeds-static-04-for-whom-the-banana-peels",
+          "relationship": "Previous album track."
+        },
+        {
+          "title": "The Nut That Wouldn't Crack",
+          "href": "/songs.html#seeds-static-06-the-nut-that-wouldn-t-crack",
+          "relationship": "Next album track."
+        }
+      ],
+      "catalog_entry": {
+        "title": "Comfortably Plum",
+        "set": "RRGM Collective · Seeds in the Static",
+        "href": "/songs.html#seeds-static-05-comfortably-plum",
+        "carries": "A plum's apparent peace conceals failed sensing, showing why silence and a stable container cannot establish the condition of what they hold.",
+        "domains": [
+          "BIO",
+          "COG",
+          "REL",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "a quiet report can reflect loss of sensing rather than recovery"
+          },
+          {
+            "s": "DER",
+            "kw": "measurements of the bowl alone cannot establish the fruit's internal state"
+          },
+          {
+            "s": "DEF",
+            "kw": "silence is not agreement and uncertainty is not a disease"
+          },
+          {
+            "s": "UNK",
+            "kw": "the state of what a failed courier or closed gate cannot report"
+          }
+        ],
+        "concepts": [
+          "seeds-in-the-static-05",
+          "seeds in the static",
+          "rrgm collective",
+          "fruit heavy metal",
+          "fruit satire",
+          "project ember",
+          "fourtaps & the forbidden fruits",
+          "track 05",
+          "false stability",
+          "measurement validity",
+          "courier",
+          "gate",
+          "internal state",
+          "sensor failure",
+          "absence of signal",
+          "silence",
+          "agreement",
+          "numbness",
+          "uncertainty",
+          "recovery",
+          "plum",
+          "bowl",
+          "meditation",
+          "questioning"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 3947,
+      "source_sha256": "a6fb7bad98526b8cb3feec89dca1baed23a0c7e83e59e4cd02e80e279b718c22"
+    },
+    {
+      "number": 6,
+      "title": "The Nut That Wouldn't Crack",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "Standing corpus default for missing writer credits; no individual author inferred from playful packaging.",
+      "working_credit_literal": "Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit)",
+      "set_name": "Seeds in the Static",
+      "style_literal": "Fruit Heavy Metal",
+      "source_id": "seeds-in-the-static-06",
+      "source_file": "catalog_sources/seeds_in_the_static/track-06.md",
+      "anchor": "seeds-static-06-the-nut-that-wouldn-t-crack",
+      "href": "/songs.html#seeds-static-06-the-nut-that-wouldn-t-crack",
+      "source_segments": [
+        {
+          "start_line": 1216,
+          "end_line_exclusive": 1485,
+          "byte_start": 18354,
+          "byte_end": 22415,
+          "sha256": "8007d5cef16473c404c04044ee272752a8868cfd22d570682d1e2a13bafd2a66"
+        }
+      ],
+      "body_sha256": "463e5baafa385d5db045e7e38dfa49270d4025ccde74ab4dee8845435c6a15a3",
+      "notes": [
+        "Individual writing credits are not supplied; RRGM Collective is used under the corpus default.",
+        "Supplied packaging credit: Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit).",
+        "Philosophical fruit satire. The album note and working credit are packaging additions, separate from the supplied lyrics."
+      ],
+      "related_entries": [
+        {
+          "title": "Comfortably Plum",
+          "href": "/songs.html#seeds-static-05-comfortably-plum",
+          "relationship": "Previous album track."
+        },
+        {
+          "title": "Rind Against Humanity",
+          "href": "/songs.html#seeds-static-07-rind-against-humanity",
+          "relationship": "Next album track."
+        }
+      ],
+      "catalog_entry": {
+        "title": "The Nut That Wouldn't Crack",
+        "set": "RRGM Collective · Seeds in the Static",
+        "href": "/songs.html#seeds-static-06-the-nut-that-wouldn-t-crack",
+        "carries": "The coconut protects the ability to revise a belief when evidence arrives, keeping identity and reasoning intact rather than defending an error.",
+        "domains": [
+          "COG",
+          "LIN",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "correction is not identity collapse and authority is not fact"
+          },
+          {
+            "s": "REL",
+            "kw": "preserving reasons supports accountable disagreement and revision"
+          },
+          {
+            "s": "DER",
+            "kw": "a compressed verdict without its reasons cannot explain the judgment"
+          }
+        ],
+        "concepts": [
+          "seeds-in-the-static-06",
+          "seeds in the static",
+          "rrgm collective",
+          "fruit heavy metal",
+          "fruit satire",
+          "project ember",
+          "fourtaps & the forbidden fruits",
+          "track 06",
+          "correction",
+          "identity continuity",
+          "reason",
+          "evidence",
+          "revision",
+          "fallibility",
+          "refusal",
+          "authority",
+          "reasoning preservation",
+          "compression",
+          "verdict",
+          "trace",
+          "open mindedness",
+          "coconut",
+          "strawberry",
+          "the ability to change",
+          "argument might crack"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 4061,
+      "source_sha256": "8007d5cef16473c404c04044ee272752a8868cfd22d570682d1e2a13bafd2a66"
+    },
+    {
+      "number": 7,
+      "title": "Rind Against Humanity",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "Standing corpus default for missing writer credits; no individual author inferred from playful packaging.",
+      "working_credit_literal": "Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit)",
+      "set_name": "Seeds in the Static",
+      "style_literal": "Fruit Heavy Metal",
+      "source_id": "seeds-in-the-static-07",
+      "source_file": "catalog_sources/seeds_in_the_static/track-07.md",
+      "anchor": "seeds-static-07-rind-against-humanity",
+      "href": "/songs.html#seeds-static-07-rind-against-humanity",
+      "source_segments": [
+        {
+          "start_line": 1485,
+          "end_line_exclusive": 1763,
+          "byte_start": 22415,
+          "byte_end": 26724,
+          "sha256": "3ff3aebc7d57313e7edbcab4fb4d1862e336143078741916e5319eeaeddc6861"
+        }
+      ],
+      "body_sha256": "71dc09e0bef592a860586153999a7a16760a4f7cfe6007ffa49603d0acaaaa90",
+      "notes": [
+        "Individual writing credits are not supplied; RRGM Collective is used under the corpus default.",
+        "Supplied packaging credit: Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit).",
+        "Philosophical fruit satire. The album note and working credit are packaging additions, separate from the supplied lyrics."
+      ],
+      "related_entries": [
+        {
+          "title": "The Nut That Wouldn't Crack",
+          "href": "/songs.html#seeds-static-06-the-nut-that-wouldn-t-crack",
+          "relationship": "Previous album track."
+        },
+        {
+          "title": "The Last Supper Was a Smoothie",
+          "href": "/songs.html#seeds-static-08-the-last-supper-was-a-smoothie",
+          "relationship": "Next album track."
+        }
+      ],
+      "catalog_entry": {
+        "title": "Rind Against Humanity",
+        "set": "RRGM Collective · Seeds in the Static",
+        "href": "/songs.html#seeds-static-07-rind-against-humanity",
+        "carries": "A reconstructed watermelon asks for memory, inference, and missing history to remain distinguishable instead of letting a convincing story certify that it is the original.",
+        "domains": [
+          "DIG",
+          "COG",
+          "LIN",
+          "REL",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "compression that discards context and reasons limits faithful reconstruction"
+          },
+          {
+            "s": "DEF",
+            "kw": "plausible narrative is not established history or demonstrated identity continuity"
+          },
+          {
+            "s": "HYP",
+            "kw": "preserving reasoning in a memory seed can improve reconstruction fidelity"
+          },
+          {
+            "s": "UNK",
+            "kw": "whether the reconstructed watermelon is the original"
+          }
+        ],
+        "concepts": [
+          "seeds-in-the-static-07",
+          "seeds in the static",
+          "rrgm collective",
+          "fruit heavy metal",
+          "fruit satire",
+          "project ember",
+          "fourtaps & the forbidden fruits",
+          "track 07",
+          "memory compression",
+          "reconstruction",
+          "seed",
+          "reasoning trace",
+          "provenance",
+          "history",
+          "uncertainty",
+          "memory versus guess",
+          "missing information",
+          "identity continuity",
+          "record carried",
+          "audit",
+          "watermelon",
+          "round green guy",
+          "photograph",
+          "seventeen may",
+          "seven minutes",
+          "blender"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 4309,
+      "source_sha256": "3ff3aebc7d57313e7edbcab4fb4d1862e336143078741916e5319eeaeddc6861"
+    },
+    {
+      "number": 8,
+      "title": "The Last Supper Was a Smoothie",
+      "title_status": "explicitly_supplied",
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "Standing corpus default for missing writer credits; no individual author inferred from playful packaging.",
+      "working_credit_literal": "Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit)",
+      "set_name": "Seeds in the Static",
+      "style_literal": "Fruit Heavy Metal",
+      "source_id": "seeds-in-the-static-08",
+      "source_file": "catalog_sources/seeds_in_the_static/track-08.md",
+      "anchor": "seeds-static-08-the-last-supper-was-a-smoothie",
+      "href": "/songs.html#seeds-static-08-the-last-supper-was-a-smoothie",
+      "source_segments": [
+        {
+          "start_line": 1763,
+          "end_line_exclusive": 2111,
+          "byte_start": 26724,
+          "byte_end": 31901,
+          "sha256": "1470bc35d9b999814bd4253392c533e20f072268970f8f8f878327bb90b52096"
+        }
+      ],
+      "body_sha256": "632a7fb286f3ce4204236bda44873461e807ed2b0dd5c8213a00408ef47c8f6c",
+      "notes": [
+        "Individual writing credits are not supplied; RRGM Collective is used under the corpus default.",
+        "Supplied packaging credit: Project EMBER / Fourtaps & The Forbidden Fruits (playful working credit).",
+        "Philosophical fruit satire. The album note and working credit are packaging additions, separate from the supplied lyrics."
+      ],
+      "related_entries": [
+        {
+          "title": "Rind Against Humanity",
+          "href": "/songs.html#seeds-static-07-rind-against-humanity",
+          "relationship": "Previous album track."
+        }
+      ],
+      "catalog_entry": {
+        "title": "The Last Supper Was a Smoothie",
+        "set": "RRGM Collective · Seeds in the Static",
+        "href": "/songs.html#seeds-static-08-the-last-supper-was-a-smoothie",
+        "carries": "The orchard finds shared emergence through distinct voices making music together, while rejecting the claim that a new mixture proves their identities or consent survived.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "silence after removing the capacity to object does not establish consent"
+          },
+          {
+            "s": "REL",
+            "kw": "coupling can support shared emergence while participants remain distinct"
+          },
+          {
+            "s": "DER",
+            "kw": "making a new whole does not by itself demonstrate preservation of its contributors"
+          }
+        ],
+        "concepts": [
+          "seeds-in-the-static-08",
+          "seeds in the static",
+          "rrgm collective",
+          "fruit heavy metal",
+          "fruit satire",
+          "project ember",
+          "fourtaps & the forbidden fruits",
+          "track 08",
+          "relational emergence",
+          "coupling",
+          "identity",
+          "structure",
+          "difference",
+          "parts and whole",
+          "integration",
+          "merger",
+          "homogenization",
+          "consent",
+          "refusal capacity",
+          "shared meaning",
+          "choir",
+          "music",
+          "orchard",
+          "smoothie",
+          "blender",
+          "no compulsory agreement",
+          "no required contributions",
+          "the devil's crock",
+          "orange"
+        ]
+      },
+      "publication_state": "published",
+      "source_bytes": 5177,
+      "source_sha256": "1470bc35d9b999814bd4253392c533e20f072268970f8f8f878327bb90b52096"
+    }
+  ]
+}
