@@ -5,10 +5,10 @@
   "source_record_count": 18,
   "arc_tracks": 16,
   "vessel_interludes": 2,
-  "published_new_count": 10,
-  "remaining_new_count": 8,
+  "published_new_count": 18,
+  "remaining_new_count": 0,
   "prior_catalog_count": 260,
-  "published_catalog_count": 270,
+  "published_catalog_count": 278,
   "intended_catalog_count": 278,
   "batches": [
     10,
@@ -1076,7 +1076,7 @@
           "no permanent decree"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_sha256": "d16fb845e8e527d875f0189dfca41af469b4bfbc5b91ac7837db830a860d14b2",
       "source_bytes": 1377
     },
@@ -1171,7 +1171,7 @@
           "care"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_sha256": "96fa9589a47869b14211e82f59012e763aacad6bc0184a41574662ff79cc7db7",
       "source_bytes": 1834
     },
@@ -1262,7 +1262,7 @@
           "adventure"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_sha256": "4590c08389ca3fa00fb6e1c5091e9ec0cb250b91686f5067f8fab59955ca9e6a",
       "source_bytes": 2079
     },
@@ -1358,7 +1358,7 @@
           "friendship"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_sha256": "76ec52d64b97461983e8ab13a48a3107c565978456b817532a05f7138e91617e",
       "source_bytes": 1837
     },
@@ -1454,7 +1454,7 @@
           "no owed forgiveness"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_sha256": "5ef5a615c3dd94024460984bc2cebb63b9ebc7186b4e786845d550337517d0dc",
       "source_bytes": 2408
     },
@@ -1550,7 +1550,7 @@
           "responsibility is not surrender"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_sha256": "9a1709db6082617d942437cf49c805884095e317e92241dc1e922194e8f86d3c",
       "source_bytes": 2339
     },
@@ -1651,7 +1651,7 @@
           "additional stops"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_sha256": "8177282b9cb314ed4a9db8ed8c2c63a58f423980e681d0db78f109ce126def74",
       "source_bytes": 3677
     },
@@ -1749,7 +1749,7 @@
           "let it wobble"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_sha256": "bb4d1db86d134a83346d844b0758e3a133536cb60dca825b03bbee15f57e448c",
       "source_bytes": 5478
     }
