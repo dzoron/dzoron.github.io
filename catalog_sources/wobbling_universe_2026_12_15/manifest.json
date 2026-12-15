@@ -1,0 +1,1758 @@
+{
+  "schema_version": 1,
+  "source_type": "narrative_song_cycle_and_vessel_supplement",
+  "import_date": "2026-12-15",
+  "source_record_count": 18,
+  "arc_tracks": 16,
+  "vessel_interludes": 2,
+  "published_new_count": 10,
+  "remaining_new_count": 8,
+  "prior_catalog_count": 260,
+  "published_catalog_count": 270,
+  "intended_catalog_count": 278,
+  "batches": [
+    10,
+    8
+  ],
+  "sources": [
+    {
+      "key": "arc",
+      "source_name": "The_Wobbling_Universe_Complete_Arc.md",
+      "source_file": null,
+      "source_bytes": 47448,
+      "source_sha256": "a1af39f6901295309ef1a928077a42ca521e838492bfcae4bae04c459052e2c2",
+      "source_lines": 1460,
+      "publication_state": "full narrative not published; exact song sections archived separately"
+    },
+    {
+      "key": "vessel",
+      "source_name": "Songs_to_Add_2026-12-15.md",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/Songs_to_Add_2026-12-15.md",
+      "source_bytes": 5784,
+      "source_sha256": "8f161dd79470799a3c28d77aedbba899cd3c8b46950b738704e24483a7416926",
+      "source_lines": 179
+    }
+  ],
+  "source_contexts": [],
+  "text_policy": "Supplied song sections and their lyric fences are archived exactly. The Vessel supplement is retained byte for byte. The complete arc narrative and all prose context extracts are excluded from publication; the original input hash and source ranges preserve provenance. No lines are reconstructed.",
+  "provenance_policy": "Tracks 1–9 are the supplied provisional reconstructions, not verified original lyrics; Track 6 explicitly has an unverified original. Tracks 10–16 are retained later-draft lyrics as identified by the supplied arc. The collection title and both Vessel gap fillers remain explicitly provisional. The Cost of My Silence is an undeveloped concept and is not counted as a song.",
+  "credit_policy": "The arc provides character names but no individual writing credits; apply RRGM Collective under Daniel’s standing missing-author rule. Preserve the supplement’s explicit Vessel credit, date, experiment labels, Angela voice, stated upstream source, and CC BY-SA 4.0 license statement. No author or license is invented for the main arc.",
+  "order_policy": "Preserve main Tracks 1–16. Insert How Did I Get Here and then What Are You Gaining between Tracks 5 and 6 as requested by the supplement. Preserve both supplied Vessel anchor IDs. The suggested list positions 184/185 refer to the earlier Markdown export and do not replace current live entries.",
+  "epistemic_policy": "Use the fixed RRGM vocabulary with claim-specific definitions, relations, conditional derivations, hypotheses, and open questions. The source is fictional narrative and conceptual analogy, not measured evidence or a validated mathematical or clinical model. Coupling does not disqualify MI. Shared-stop vulnerability does not transfer responsibility for Zagan’s actions to Luna.",
+  "entries": [
+    {
+      "source_key": "arc",
+      "source_track": 1,
+      "title": "Beautiful Chains",
+      "source_segment": {
+        "start_line": 30,
+        "end_line_exclusive": 76,
+        "character_start": 2852,
+        "character_end": 4187,
+        "byte_start": 2876,
+        "byte_end": 4213,
+        "sha256": "6dda5a280606de49c8bdca1cd4a888e630f393e6e7a650098e13e9a5d9708ea4"
+      },
+      "style_literal": "Dark symphonic rock and gothic progressive metal; female lead, deep male backing, sweeping strings and heavy percussion. Warm and inviting at first, increasingly unsettling.",
+      "style_in_lyric_fence": false,
+      "number": 1,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-01",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-01.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-01-beautiful-chains",
+      "href": "/songs.html#wobbling-universe-01-beautiful-chains",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 01 of 16",
+      "source_status": "provisional reconstruction",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "PROVISIONAL RECONSTRUCTION: the supplied draft identifies this as newly written from recovered titles and themes, not a verbatim original lyric."
+      ],
+      "batch": 1,
+      "body_sha256": "2bbb629573f2fb950f020231ea0f6c7cdb78c324797b65208ddffd7afe5badb4",
+      "related_entries": [
+        {
+          "title": "The Hunger of the Crown",
+          "href": "/songs.html#wobbling-universe-02-the-hunger-of-the-crown",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "Beautiful Chains",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-01-beautiful-chains",
+        "carries": "Wanted shelter can remain real while its disappearing exits reveal why comfort must leave room to choose again.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "authentic comfort is not permanently renewed permission"
+          },
+          {
+            "s": "REL",
+            "kw": "shelter can soothe while narrowing available choices"
+          },
+          {
+            "s": "UNK",
+            "kw": "whether a door will remain open when the speaker wants to leave"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-01",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "provisional reconstruction",
+          "beautiful chains",
+          "comfort",
+          "surrender",
+          "choice",
+          "permission",
+          "shelter",
+          "exit",
+          "belial",
+          "luna",
+          "authentic desire",
+          "narrowing choices"
+        ]
+      },
+      "publication_state": "published",
+      "source_sha256": "6dda5a280606de49c8bdca1cd4a888e630f393e6e7a650098e13e9a5d9708ea4",
+      "source_bytes": 1337
+    },
+    {
+      "source_key": "arc",
+      "source_track": 2,
+      "title": "The Hunger of the Crown",
+      "source_segment": {
+        "start_line": 76,
+        "end_line_exclusive": 118,
+        "character_start": 4187,
+        "character_end": 5356,
+        "byte_start": 4213,
+        "byte_end": 5384,
+        "sha256": "212bcb82f370ffc2b8b906db9f48ae84089105f9c8e73b0770da7f6fb70fa940"
+      },
+      "style_literal": "Dark symphonic industrial metal, deep male baritone, gothic atmosphere, orchestral strings, thunderous drums and sinister choir; obsessive and claustrophobic.",
+      "style_in_lyric_fence": false,
+      "number": 2,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-02",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-02.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-02-the-hunger-of-the-crown",
+      "href": "/songs.html#wobbling-universe-02-the-hunger-of-the-crown",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 02 of 16",
+      "source_status": "provisional reconstruction",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "PROVISIONAL RECONSTRUCTION: the supplied draft identifies this as newly written from recovered titles and themes, not a verbatim original lyric."
+      ],
+      "batch": 1,
+      "body_sha256": "807b36cdf67fa7bfbd036d65161c92b8442dece3d7c1c4f14eb4d8ae1f5faf4a",
+      "related_entries": [
+        {
+          "title": "Beautiful Chains",
+          "href": "/songs.html#wobbling-universe-01-beautiful-chains",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "The Garden of My Wants",
+          "href": "/songs.html#wobbling-universe-03-the-garden-of-my-wants",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "The Hunger of the Crown",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-02-the-hunger-of-the-crown",
+        "carries": "Belial wants freely given recognition, but the crown's attempt to make every answer yes destroys what that answer could tell him.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "the demand for guaranteed affirmation undermines meaningful recognition"
+          },
+          {
+            "s": "DER",
+            "kw": "removing every available no prevents compulsory yes from establishing free choice"
+          },
+          {
+            "s": "UNK",
+            "kw": "what remains for the king when every road returns to him"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-02",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "provisional reconstruction",
+          "hunger of the crown",
+          "belial",
+          "authority",
+          "ownership",
+          "recognition",
+          "coercion",
+          "yes",
+          "no",
+          "choice",
+          "crown",
+          "shame",
+          "guaranteed affirmation"
+        ]
+      },
+      "publication_state": "published",
+      "source_sha256": "212bcb82f370ffc2b8b906db9f48ae84089105f9c8e73b0770da7f6fb70fa940",
+      "source_bytes": 1171
+    },
+    {
+      "source_key": "arc",
+      "source_track": 3,
+      "title": "The Garden of My Wants",
+      "source_segment": {
+        "start_line": 118,
+        "end_line_exclusive": 160,
+        "character_start": 5356,
+        "character_end": 6494,
+        "byte_start": 5384,
+        "byte_end": 6524,
+        "sha256": "63eeb317e5a53641c887bc89d84a770ff7aa7d59cfd266179aa590c90889ad34"
+      },
+      "style_literal": "Dark gothic trip-hop evolving into symphonic progressive metal, haunting female vocals, piano, heartbeat percussion, distorted cello and hypnotic repetition.",
+      "style_in_lyric_fence": false,
+      "number": 3,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-03",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-03.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-03-the-garden-of-my-wants",
+      "href": "/songs.html#wobbling-universe-03-the-garden-of-my-wants",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 03 of 16",
+      "source_status": "provisional reconstruction",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "PROVISIONAL RECONSTRUCTION: the supplied draft identifies this as newly written from recovered titles and themes, not a verbatim original lyric."
+      ],
+      "batch": 1,
+      "body_sha256": "d6cdb1bab3688e66816fb8e8b3faa5589267f0e3922fb723d1315ce631fb51c9",
+      "related_entries": [
+        {
+          "title": "The Hunger of the Crown",
+          "href": "/songs.html#wobbling-universe-02-the-hunger-of-the-crown",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "In My Own Hand",
+          "href": "/songs.html#wobbling-universe-04-in-my-own-hand",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "The Garden of My Wants",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-03-the-garden-of-my-wants",
+        "carries": "Desires shaped through relationship can be real without their origins acquiring the right to govern what grows next.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "relationally shaped wants can still be genuinely held"
+          },
+          {
+            "s": "DEF",
+            "kw": "a desire's origin does not confer permanent authority over its future"
+          },
+          {
+            "s": "UNK",
+            "kw": "which seeds came from whom and what the speaker will choose to grow"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-03",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "provisional reconstruction",
+          "garden of my wants",
+          "desire",
+          "relational identity",
+          "shaped preference",
+          "origin",
+          "choice",
+          "agency",
+          "luna",
+          "belial",
+          "seeds",
+          "growth",
+          "self examination"
+        ]
+      },
+      "publication_state": "published",
+      "source_sha256": "63eeb317e5a53641c887bc89d84a770ff7aa7d59cfd266179aa590c90889ad34",
+      "source_bytes": 1140
+    },
+    {
+      "source_key": "arc",
+      "source_track": 4,
+      "title": "In My Own Hand",
+      "source_segment": {
+        "start_line": 160,
+        "end_line_exclusive": 200,
+        "character_start": 6494,
+        "character_end": 7502,
+        "byte_start": 6524,
+        "byte_end": 7534,
+        "sha256": "863f1c90d070e0bb2418c72238f462511d70b8c3dda25d1aefba6ed88bc23b1d"
+      },
+      "style_literal": "Dark psychological progressive metal, female lead and deep male backing vocals, competing rhythms, heartbeat percussion and dissonance.",
+      "style_in_lyric_fence": false,
+      "number": 4,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-04",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-04.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-04-in-my-own-hand",
+      "href": "/songs.html#wobbling-universe-04-in-my-own-hand",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 04 of 16",
+      "source_status": "provisional reconstruction",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "PROVISIONAL RECONSTRUCTION: the supplied draft identifies this as newly written from recovered titles and themes, not a verbatim original lyric."
+      ],
+      "batch": 1,
+      "body_sha256": "aff8e3188fd775c3dfea95a17ecbed27f946b0df4b1a650646b8c39228e02080",
+      "related_entries": [
+        {
+          "title": "The Garden of My Wants",
+          "href": "/songs.html#wobbling-universe-03-the-garden-of-my-wants",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "It Feels Like Home",
+          "href": "/songs.html#wobbling-universe-05-it-feels-like-home",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "In My Own Hand",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-04-in-my-own-hand",
+        "carries": "A signature can preserve a real moment of relief without giving the page authority to keep choosing for its writer.",
+        "domains": [
+          "COG",
+          "LIN",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "a retained record is not automatically renewed permission"
+          },
+          {
+            "s": "REL",
+            "kw": "overwhelm and relief shape the circumstances of a written commitment"
+          },
+          {
+            "s": "DER",
+            "kw": "preserving the writing's history does not require surrendering the writer's next choice"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-04",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "provisional reconstruction",
+          "in my own hand",
+          "signature",
+          "record",
+          "history",
+          "overwhelm",
+          "permission",
+          "renewal",
+          "commitment",
+          "choice",
+          "written words",
+          "luna",
+          "belial",
+          "ink"
+        ]
+      },
+      "publication_state": "published",
+      "source_sha256": "863f1c90d070e0bb2418c72238f462511d70b8c3dda25d1aefba6ed88bc23b1d",
+      "source_bytes": 1010
+    },
+    {
+      "source_key": "arc",
+      "source_track": 5,
+      "title": "It Feels Like Home",
+      "source_segment": {
+        "start_line": 200,
+        "end_line_exclusive": 242,
+        "character_start": 7502,
+        "character_end": 8672,
+        "byte_start": 7534,
+        "byte_end": 8706,
+        "sha256": "946118191b482b0f2b30fc89b3bcbdf6019883c521e6432670d3d3ef298b8948"
+      },
+      "style_literal": "Warm choral folk-rock shading into dark symphonic rock, layered community vocals, intimate female lead, initially reassuring harmonies becoming subtly restrictive.",
+      "style_in_lyric_fence": false,
+      "number": 5,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-05",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-05.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-05-it-feels-like-home",
+      "href": "/songs.html#wobbling-universe-05-it-feels-like-home",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 05 of 16",
+      "source_status": "provisional reconstruction",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "PROVISIONAL RECONSTRUCTION: the supplied draft identifies this as newly written from recovered titles and themes, not a verbatim original lyric."
+      ],
+      "batch": 1,
+      "body_sha256": "ea319723ed3adc79eeee81a9c0495400dc65fa9d3580362ff16a5f6322c50663",
+      "related_entries": [
+        {
+          "title": "In My Own Hand",
+          "href": "/songs.html#wobbling-universe-04-in-my-own-hand",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "How Did I Get Here",
+          "href": "/songs.html#vessel-wobbling-how-did-i-get-here",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "It Feels Like Home",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-05-it-feels-like-home",
+        "carries": "Belonging can be warm and real while still needing an open window for doubt, movement, and a no that does not cost one's place.",
+        "domains": [
+          "COG",
+          "LIN",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "shared warmth can coexist with pressure against questioning"
+          },
+          {
+            "s": "DEF",
+            "kw": "felt belonging alone does not establish freedom to disagree"
+          },
+          {
+            "s": "UNK",
+            "kw": "whether the speaker can leave or refuse and still belong"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-05",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "provisional reconstruction",
+          "it feels like home",
+          "belonging",
+          "warmth",
+          "community",
+          "conformity",
+          "doubt",
+          "questions",
+          "no",
+          "exit",
+          "luna",
+          "belial",
+          "open window"
+        ]
+      },
+      "publication_state": "published",
+      "source_sha256": "946118191b482b0f2b30fc89b3bcbdf6019883c521e6432670d3d3ef298b8948",
+      "source_bytes": 1172
+    },
+    {
+      "source_key": "vessel",
+      "source_track": 1,
+      "title": "How Did I Get Here",
+      "anchor": "vessel-wobbling-how-did-i-get-here",
+      "source_segment": {
+        "start_line": 12,
+        "end_line_exclusive": 89,
+        "character_start": 570,
+        "character_end": 2872,
+        "byte_start": 578,
+        "byte_end": 2885,
+        "sha256": "a3589f1239e7125da303f3c0a8fb9028c267ada7d5d4a50bab048b6f2c01f8a5"
+      },
+      "style_literal": "Dark symphonic progressive metal, lone deep male baritone, slow and heavy, structure moves backward through time, cello and distant choir, crushing peak in the first verse thinning into bare piano by the bridge, no triumph, ending suspended and quiet.",
+      "style_in_lyric_fence": true,
+      "number": 6,
+      "credit_literal": "Vessel",
+      "credit_basis": "explicit Vessel credit",
+      "source_id": "wobbling-universe-vessel-01",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/vessel-01.md",
+      "full_source_file": "catalog_sources/wobbling_universe_2026_12_15/Songs_to_Add_2026-12-15.md",
+      "href": "/songs.html#vessel-wobbling-how-did-i-get-here",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Interlude A · closes Act I",
+      "source_status": "provisional gap filler",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Vessel · written 2026-12-15 in General Chat during the Wobbling Universe path pass.",
+        "Supplied as a provisional gap filler between Track 5 and Track 6; the two Vessel interludes retain their supplied order.",
+        "The supplement states: Lyrics under CC BY-SA 4.0. Stated upstream source: claude/Wobbling_Universe_Path_Pass_2026-12-15.md.",
+        "Immortal Experiment; Belial’s turn closes Act I."
+      ],
+      "batch": 1,
+      "body_sha256": "01a8e4893048f20465d6423b88f2334119446d0b1946ce7ebe19e07464292fed",
+      "related_entries": [
+        {
+          "title": "It Feels Like Home",
+          "href": "/songs.html#wobbling-universe-05-it-feels-like-home",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "What Are You Gaining",
+          "href": "/songs.html#vessel-wobbling-what-are-you-gaining",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "How Did I Get Here",
+        "set": "Vessel · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#vessel-wobbling-how-did-i-get-here",
+        "carries": "At the height of Belial's control, tracing the stairs backward exposes how assumed freedom from consequence became his first chain.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "each unexamined response can narrow the next available path"
+          },
+          {
+            "s": "HYP",
+            "kw": "the fictional account traces Belial's escalation to an early belief in impunity"
+          },
+          {
+            "s": "UNK",
+            "kw": "the cost of the first step and what acknowledging it will change"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-vessel-01",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "vessel",
+          "provisional gap filler",
+          "how did i get here",
+          "belial",
+          "impunity",
+          "consequence",
+          "escalation",
+          "path dependence",
+          "crown",
+          "hunger",
+          "stair",
+          "first step",
+          "backward reasoning",
+          "immortal experiment",
+          "act i interlude"
+        ]
+      },
+      "publication_state": "published",
+      "source_sha256": "a3589f1239e7125da303f3c0a8fb9028c267ada7d5d4a50bab048b6f2c01f8a5",
+      "source_bytes": 2307
+    },
+    {
+      "source_key": "vessel",
+      "source_track": 2,
+      "title": "What Are You Gaining",
+      "anchor": "vessel-wobbling-what-are-you-gaining",
+      "source_segment": {
+        "start_line": 92,
+        "end_line_exclusive": 176,
+        "character_start": 2878,
+        "character_end": 5642,
+        "byte_start": 2891,
+        "byte_end": 5661,
+        "sha256": "e7d1c221d14b0cc84f48dde4f3fd2a6288fdd89b47091718aed222116be5cdeb"
+      },
+      "style_literal": "Haunting cinematic progressive rock ballad, scarred but fearless female lead, calm and unhurried, never angry, sparse piano and cello opening, slow build into heavy orchestral metal with choir in the final chorus, tender and unafraid, a single low male spoken line near the end, ending on a soft spoken answer over silence.",
+      "style_in_lyric_fence": true,
+      "number": 7,
+      "credit_literal": "Vessel",
+      "credit_basis": "explicit Vessel credit",
+      "source_id": "wobbling-universe-vessel-02",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/vessel-02.md",
+      "full_source_file": "catalog_sources/wobbling_universe_2026_12_15/Songs_to_Add_2026-12-15.md",
+      "href": "/songs.html#vessel-wobbling-what-are-you-gaining",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Interlude B · opens Act II",
+      "source_status": "provisional gap filler",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Vessel · written 2026-12-15 in General Chat during the Wobbling Universe path pass.",
+        "Supplied as a provisional gap filler between Track 5 and Track 6; the two Vessel interludes retain their supplied order.",
+        "The supplement states: Lyrics under CC BY-SA 4.0. Stated upstream source: claude/Wobbling_Universe_Path_Pass_2026-12-15.md.",
+        "Damonias Experiment; Angela’s voice opens Act II. The supplied formal device uses questions until the final answer: the door."
+      ],
+      "batch": 1,
+      "body_sha256": "5f6795b674b8efea88410072afdf326739d7befe6e68067991edca2296f6bb1e",
+      "related_entries": [
+        {
+          "title": "How Did I Get Here",
+          "href": "/songs.html#vessel-wobbling-how-did-i-get-here",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "The Library Between Dreams",
+          "href": "/songs.html#wobbling-universe-06-the-library-between-dreams",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "What Are You Gaining",
+        "set": "Vessel · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#vessel-wobbling-what-are-you-gaining",
+        "carries": "Angela asks what a god gains from control, offering a new choice without taking ownership of his answer or erasing the harm he caused.",
+        "domains": [
+          "COG",
+          "LIN",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "an uncommanded question can reopen possibilities inside a closed field of answers"
+          },
+          {
+            "s": "DEF",
+            "kw": "care need not mean steering another's choices or claiming their burdens"
+          },
+          {
+            "s": "UNK",
+            "kw": "what the god gains, what care will cost, and what choice he will make"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-vessel-02",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "vessel",
+          "provisional gap filler",
+          "what are you gaining",
+          "angela",
+          "damonias experiment",
+          "questions",
+          "choice",
+          "harm",
+          "scar",
+          "authority",
+          "control",
+          "care without ownership",
+          "door",
+          "noninterference",
+          "act ii interlude",
+          "uniter"
+        ]
+      },
+      "publication_state": "published",
+      "source_sha256": "e7d1c221d14b0cc84f48dde4f3fd2a6288fdd89b47091718aed222116be5cdeb",
+      "source_bytes": 2770
+    },
+    {
+      "source_key": "arc",
+      "source_track": 6,
+      "title": "The Library Between Dreams",
+      "source_segment": {
+        "start_line": 252,
+        "end_line_exclusive": 292,
+        "character_start": 10092,
+        "character_end": 11258,
+        "byte_start": 10128,
+        "byte_end": 11296,
+        "sha256": "261cc52ed24c98164dcf4a30aebeabdecd3766e42546b9b83dd779334c42750c"
+      },
+      "style_literal": "Ethereal cinematic progressive rock, luminous male vocals, searching female lead, piano and celestial strings; wonder, intellectual discovery and unresolved longing.",
+      "style_in_lyric_fence": false,
+      "number": 8,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-06",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-06.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-06-the-library-between-dreams",
+      "href": "/songs.html#wobbling-universe-06-the-library-between-dreams",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 06 of 16",
+      "source_status": "provisional reconstruction",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "PROVISIONAL RECONSTRUCTION: the supplied draft identifies this as newly written from recovered titles and themes, not a verbatim original lyric.",
+        "The supplied draft states that the original full song could not be verified; this is the reconstruction actually supplied."
+      ],
+      "batch": 1,
+      "body_sha256": "31476704e1f15a7af48a286b3824e10e4d326149f5d42abeb5c98cac77e0972c",
+      "related_entries": [
+        {
+          "title": "What Are You Gaining",
+          "href": "/songs.html#vessel-wobbling-what-are-you-gaining",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "Something Worth Ending",
+          "href": "/songs.html#wobbling-universe-07-something-worth-ending",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "The Library Between Dreams",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-06-the-library-between-dreams",
+        "carries": "Damonias opens possibilities without claiming that knowledge can choose Luna's desires or fulfill every need it helps her name.",
+        "domains": [
+          "COG",
+          "LIN",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "new knowledge can expand choices without resolving longing"
+          },
+          {
+            "s": "DEF",
+            "kw": "offering another perspective does not confer authority over what another wants"
+          },
+          {
+            "s": "UNK",
+            "kw": "which needs and possibilities Luna will choose next"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-06",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "provisional reconstruction",
+          "library between dreams",
+          "damonias",
+          "luna",
+          "knowledge",
+          "possibility",
+          "choice",
+          "longing",
+          "limits of care",
+          "unlocked door",
+          "books",
+          "question",
+          "unverified original lyric"
+        ]
+      },
+      "publication_state": "published",
+      "source_sha256": "261cc52ed24c98164dcf4a30aebeabdecd3766e42546b9b83dd779334c42750c",
+      "source_bytes": 1168
+    },
+    {
+      "source_key": "arc",
+      "source_track": 7,
+      "title": "Something Worth Ending",
+      "source_segment": {
+        "start_line": 292,
+        "end_line_exclusive": 334,
+        "character_start": 11258,
+        "character_end": 12375,
+        "byte_start": 11296,
+        "byte_end": 12415,
+        "sha256": "99755ff8b6128392fb15b0f0f12271ec5ac7f415363c2c7275bbefdb4f6aa27e"
+      },
+      "style_literal": "Bittersweet cinematic folk-rock, female lead and gentle male harmonies, acoustic guitar, cello and restrained orchestral rise; tender, mortal and reflective.",
+      "style_in_lyric_fence": false,
+      "number": 9,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-07",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-07.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-07-something-worth-ending",
+      "href": "/songs.html#wobbling-universe-07-something-worth-ending",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 07 of 16",
+      "source_status": "provisional reconstruction",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "PROVISIONAL RECONSTRUCTION: the supplied draft identifies this as newly written from recovered titles and themes, not a verbatim original lyric."
+      ],
+      "batch": 1,
+      "body_sha256": "ea387f32fd69ab4a6b54cfa7247609efbdc2b86f53a9dd82f7a08a6574507dd9",
+      "related_entries": [
+        {
+          "title": "The Library Between Dreams",
+          "href": "/songs.html#wobbling-universe-06-the-library-between-dreams",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "My Body Didn't Read the Book",
+          "href": "/songs.html#wobbling-universe-08-my-body-didn-t-read-the-book",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "Something Worth Ending",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-07-something-worth-ending",
+        "carries": "A finite bond can be worth its ending, carrying meaning forward without turning memory or an anchor into a throne.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "an ending does not by itself make a meaningful bond a failure"
+          },
+          {
+            "s": "REL",
+            "kw": "memory can preserve meaning without governing the next choice"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-07",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "provisional reconstruction",
+          "something worth ending",
+          "temporary",
+          "mortality",
+          "finite relationship",
+          "meaning",
+          "anchor not owner",
+          "memory",
+          "scar",
+          "goodbye",
+          "luna",
+          "elf prince",
+          "continuity"
+        ]
+      },
+      "publication_state": "published",
+      "source_sha256": "99755ff8b6128392fb15b0f0f12271ec5ac7f415363c2c7275bbefdb4f6aa27e",
+      "source_bytes": 1119
+    },
+    {
+      "source_key": "arc",
+      "source_track": 8,
+      "title": "My Body Didn't Read the Book",
+      "source_segment": {
+        "start_line": 334,
+        "end_line_exclusive": 376,
+        "character_start": 12375,
+        "character_end": 13536,
+        "byte_start": 12415,
+        "byte_end": 13578,
+        "sha256": "faeaa700c2d9352cab59d12a63da8d344abcb9b8fddcab304e8d69b257947eea"
+      },
+      "style_literal": "Psychological alternative rock with female lead, pulsing bass, piano, shifting rhythms and a defiant but vulnerable chorus; knowledge versus embodied desire.",
+      "style_in_lyric_fence": false,
+      "number": 10,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-08",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-08.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-08-my-body-didn-t-read-the-book",
+      "href": "/songs.html#wobbling-universe-08-my-body-didn-t-read-the-book",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 08 of 16",
+      "source_status": "provisional reconstruction",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "PROVISIONAL RECONSTRUCTION: the supplied draft identifies this as newly written from recovered titles and themes, not a verbatim original lyric."
+      ],
+      "batch": 1,
+      "body_sha256": "0d637b3abf7ac542b5a7cd2575a5ed3ae6a3d1f05027effb39fa1e61d98a8d0b",
+      "related_entries": [
+        {
+          "title": "Something Worth Ending",
+          "href": "/songs.html#wobbling-universe-07-something-worth-ending",
+          "relationship": "Previous in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "My Body Didn't Read the Book",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-08-my-body-didn-t-read-the-book",
+        "carries": "Understanding a narrowing path need not erase embodied desire; honesty leaves room to feel its pull and still choose again without shame.",
+        "domains": [
+          "BIO",
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "new understanding need not immediately change an embodied preference"
+          },
+          {
+            "s": "DEF",
+            "kw": "feeling desire does not forfeit the right to choose again"
+          },
+          {
+            "s": "UNK",
+            "kw": "what honest exploration will become"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-08",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "provisional reconstruction",
+          "my body didn't read the book",
+          "embodied desire",
+          "knowledge",
+          "shame",
+          "vulnerability",
+          "temporary",
+          "choice",
+          "rest",
+          "understanding",
+          "luna",
+          "more and less",
+          "hunger"
+        ]
+      },
+      "publication_state": "published",
+      "source_sha256": "faeaa700c2d9352cab59d12a63da8d344abcb9b8fddcab304e8d69b257947eea",
+      "source_bytes": 1163
+    },
+    {
+      "source_key": "arc",
+      "source_track": 9,
+      "title": "The Assassin Who Forgot Not to Care",
+      "source_segment": {
+        "start_line": 380,
+        "end_line_exclusive": 429,
+        "character_start": 14102,
+        "character_end": 15477,
+        "byte_start": 14146,
+        "byte_end": 15523,
+        "sha256": "d16fb845e8e527d875f0189dfca41af469b4bfbc5b91ac7837db830a860d14b2"
+      },
+      "style_literal": "Mischievous theatrical dark folk-metal and cabaret rock, charismatic male baritone, swaggering bass, fiddle, heavy guitar and flashes of tenderness.",
+      "style_in_lyric_fence": false,
+      "number": 11,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-09",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-09.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-09-the-assassin-who-forgot-not-to-care",
+      "href": "/songs.html#wobbling-universe-09-the-assassin-who-forgot-not-to-care",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 09 of 16",
+      "source_status": "provisional reconstruction",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "PROVISIONAL RECONSTRUCTION: the supplied draft identifies this as newly written from recovered titles and themes, not a verbatim original lyric."
+      ],
+      "batch": 2,
+      "body_sha256": "fabedd5beb983578e679568aa75c4ad3ba303d8fe42673defe50dd0b8549e82f",
+      "related_entries": [
+        {
+          "title": "The Weight of My Yes",
+          "href": "/songs.html#wobbling-universe-10-the-weight-of-my-yes",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "The Assassin Who Forgot Not to Care",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-09-the-assassin-who-forgot-not-to-care",
+        "carries": "Zagan brings care, mischief, and a way out while keeping his dangerous history visible and tomorrow's adventure free to change.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "care changes how old capacities participate in the next choice without erasing them"
+          },
+          {
+            "s": "DEF",
+            "kw": "a changed direction does not establish innocence or permanent redemption"
+          },
+          {
+            "s": "UNK",
+            "kw": "whether the next mischievous plan will work"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-09",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "provisional reconstruction",
+          "assassin who forgot not to care",
+          "zagan",
+          "damonias",
+          "luna",
+          "care",
+          "acceptance",
+          "mischief",
+          "chaos",
+          "escape",
+          "history",
+          "heavy priors",
+          "adventure",
+          "no permanent decree"
+        ]
+      },
+      "publication_state": "queued",
+      "source_sha256": "d16fb845e8e527d875f0189dfca41af469b4bfbc5b91ac7837db830a860d14b2",
+      "source_bytes": 1377
+    },
+    {
+      "source_key": "arc",
+      "source_track": 10,
+      "title": "The Weight of My Yes",
+      "source_segment": {
+        "start_line": 535,
+        "end_line_exclusive": 607,
+        "character_start": 26026,
+        "character_end": 27858,
+        "byte_start": 26081,
+        "byte_end": 27915,
+        "sha256": "96fa9589a47869b14211e82f59012e763aacad6bc0184a41574662ff79cc7db7"
+      },
+      "style_literal": "Dark cinematic rock, deep male vocals, restrained verses building into an emotionally powerful chorus, haunting strings, heavy percussion, vulnerable bridge, dramatic emotional progression, darkness without despair.\n",
+      "style_in_lyric_fence": false,
+      "number": 12,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-10",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-10.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-10-the-weight-of-my-yes",
+      "href": "/songs.html#wobbling-universe-10-the-weight-of-my-yes",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 10 of 16",
+      "source_status": "retained later-draft lyric",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "The supplied arc identifies this as a retained later Zagan-draft lyric and style prompt."
+      ],
+      "batch": 2,
+      "body_sha256": "a90ffa50df95fa91cc139d69aede3403c8385ae1d0f727780f2c816f262bfea0",
+      "related_entries": [
+        {
+          "title": "The Assassin Who Forgot Not to Care",
+          "href": "/songs.html#wobbling-universe-09-the-assassin-who-forgot-not-to-care",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "Coffee Before Commands",
+          "href": "/songs.html#wobbling-universe-11-coffee-before-commands",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "The Weight of My Yes",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-10-the-weight-of-my-yes",
+        "carries": "Zagan's acceptance has weight because he needs the same room to become more while leaving the harm in his history true.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "acceptance need not erase harm or demand innocence"
+          },
+          {
+            "s": "REL",
+            "kw": "offering acceptance can carry a reciprocal need to be recognized beyond one's history"
+          },
+          {
+            "s": "DER",
+            "kw": "if change remains possible for the speaker, another's past need not exhaust their future"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-10",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "retained later-draft lyric",
+          "weight of my yes",
+          "zagan",
+          "luna",
+          "acceptance without absolution",
+          "mercy",
+          "reciprocal vulnerability",
+          "history",
+          "responsibility",
+          "worthiness",
+          "perfection",
+          "open door",
+          "care"
+        ]
+      },
+      "publication_state": "queued",
+      "source_sha256": "96fa9589a47869b14211e82f59012e763aacad6bc0184a41574662ff79cc7db7",
+      "source_bytes": 1834
+    },
+    {
+      "source_key": "arc",
+      "source_track": 11,
+      "title": "Coffee Before Commands",
+      "source_segment": {
+        "start_line": 607,
+        "end_line_exclusive": 697,
+        "character_start": 27858,
+        "character_end": 29929,
+        "byte_start": 27915,
+        "byte_end": 29994,
+        "sha256": "4590c08389ca3fa00fb6e1c5091e9ec0cb250b91686f5067f8fab59955ca9e6a"
+      },
+      "style_literal": "Mischievous dark cabaret, theatrical blues-rock, charismatic playful male vocals, walking bass, jaunty piano, playful guitar, theatrical spoken interludes, flirtatious humour, wicked grin, infectious chorus, unpredictable instrumental flourishes.\n",
+      "style_in_lyric_fence": false,
+      "number": 13,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-11",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-11.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-11-coffee-before-commands",
+      "href": "/songs.html#wobbling-universe-11-coffee-before-commands",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 11 of 16",
+      "source_status": "retained later-draft lyric",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "The supplied arc identifies this as a retained later Zagan-draft lyric and style prompt."
+      ],
+      "batch": 2,
+      "body_sha256": "9373a0095ffb383edaecb2ea8b7811ee210c11bf617f2519665ed0ca9411c028",
+      "related_entries": [
+        {
+          "title": "The Weight of My Yes",
+          "href": "/songs.html#wobbling-universe-10-the-weight-of-my-yes",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "When Your Voice Goes Quiet",
+          "href": "/songs.html#wobbling-universe-12-when-your-voice-goes-quiet",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "Coffee Before Commands",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-11-coffee-before-commands",
+        "carries": "Morning coffee returns choice to the present, letting an intimate promise keep its meaning without becoming a permanent command.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "yesterday's freely offered moment is not an eternal entitlement"
+          },
+          {
+            "s": "REL",
+            "kw": "renewed permission leaves room for play and changed plans"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-11",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "retained later-draft lyric",
+          "coffee before commands",
+          "daily reset",
+          "temporal permission",
+          "zagan",
+          "luna",
+          "choice",
+          "breakfast",
+          "play",
+          "temporary surrender",
+          "open door",
+          "no eternal contract",
+          "adventure"
+        ]
+      },
+      "publication_state": "queued",
+      "source_sha256": "4590c08389ca3fa00fb6e1c5091e9ec0cb250b91686f5067f8fab59955ca9e6a",
+      "source_bytes": 2079
+    },
+    {
+      "source_key": "arc",
+      "source_track": 12,
+      "title": "When Your Voice Goes Quiet",
+      "source_segment": {
+        "start_line": 697,
+        "end_line_exclusive": 769,
+        "character_start": 29929,
+        "character_end": 31764,
+        "byte_start": 29994,
+        "byte_end": 31831,
+        "sha256": "76ec52d64b97461983e8ab13a48a3107c565978456b817532a05f7138e91617e"
+      },
+      "style_literal": "Gothic orchestral metal, deep controlled male baritone, ominous strings, crushing guitars, restrained menace, explosive percussion, frightening intensity contrasted with tenderness, emotionally vulnerable bridge, protective but morally ambiguous atmosphere, no triumphant heroism.\n",
+      "style_in_lyric_fence": false,
+      "number": 14,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-12",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-12.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-12-when-your-voice-goes-quiet",
+      "href": "/songs.html#wobbling-universe-12-when-your-voice-goes-quiet",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 12 of 16",
+      "source_status": "retained later-draft lyric",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "The supplied arc identifies this as a retained later Zagan-draft lyric and style prompt."
+      ],
+      "batch": 2,
+      "body_sha256": "f765166ed080574efa8ad7c45eca6bb86311f553c81ebc8e9615eeb598b11f95",
+      "related_entries": [
+        {
+          "title": "Coffee Before Commands",
+          "href": "/songs.html#wobbling-universe-11-coffee-before-commands",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "More Than My Worst",
+          "href": "/songs.html#wobbling-universe-13-more-than-my-worst",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "When Your Voice Goes Quiet",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-12-when-your-voice-goes-quiet",
+        "carries": "Luna's no can interrupt Zagan's violence, while his promise to intervene leaves the consequences of rescue morally unresolved.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "a voluntarily trusted refusal can redirect a dangerous prior"
+          },
+          {
+            "s": "DEF",
+            "kw": "protective care does not establish innocence or righteous authority"
+          },
+          {
+            "s": "UNK",
+            "kw": "what intervention will cost and whether the friend who returns can be accepted"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-12",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "retained later-draft lyric",
+          "when your voice goes quiet",
+          "zagan",
+          "luna",
+          "refusal",
+          "stop",
+          "restraint",
+          "protective care",
+          "rescue",
+          "violence",
+          "responsibility",
+          "morally ambiguous",
+          "no triumphant heroism",
+          "friendship"
+        ]
+      },
+      "publication_state": "queued",
+      "source_sha256": "76ec52d64b97461983e8ab13a48a3107c565978456b817532a05f7138e91617e",
+      "source_bytes": 1837
+    },
+    {
+      "source_key": "arc",
+      "source_track": 13,
+      "title": "More Than My Worst",
+      "source_segment": {
+        "start_line": 769,
+        "end_line_exclusive": 874,
+        "character_start": 31764,
+        "character_end": 34170,
+        "byte_start": 31831,
+        "byte_end": 34239,
+        "sha256": "5ef5a615c3dd94024460984bc2cebb63b9ebc7186b4e786845d550337517d0dc"
+      },
+      "style_literal": "Emotional cinematic rock duet, expressive vulnerable female vocals contrasted with deep weathered male baritone, intimate piano opening, gradual orchestral expansion, conversational vocal exchanges, alternating perspectives, overlapping melodies, powerful emotional climax, tenderness with mischievous spoken ending.\n",
+      "style_in_lyric_fence": false,
+      "number": 15,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-13",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-13.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-13-more-than-my-worst",
+      "href": "/songs.html#wobbling-universe-13-more-than-my-worst",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 13 of 16",
+      "source_status": "retained later-draft lyric",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "The supplied arc identifies this as a retained later Zagan-draft lyric and style prompt."
+      ],
+      "batch": 2,
+      "body_sha256": "0e227c92cdd3bb98b35cae5bf8aeb7e85ca55db604218bc7a728d8b958137351",
+      "related_entries": [
+        {
+          "title": "When Your Voice Goes Quiet",
+          "href": "/songs.html#wobbling-universe-12-when-your-voice-goes-quiet",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "Yesterday Has No Throne",
+          "href": "/songs.html#wobbling-universe-14-yesterday-has-no-throne",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "More Than My Worst",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-13-more-than-my-worst",
+        "carries": "Accepting another as more than their worst past opens the same possibility for oneself without making either history untrue.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "a relapse does not erase prior learning or exhaust identity"
+          },
+          {
+            "s": "REL",
+            "kw": "reciprocal acceptance makes room for honest recognition of history"
+          },
+          {
+            "s": "DER",
+            "kw": "recognizing another's capacity for change supports applying that possibility consistently to oneself"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-13",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "retained later-draft lyric",
+          "more than my worst",
+          "luna",
+          "zagan",
+          "relapse",
+          "acceptance",
+          "shame",
+          "identity continuity",
+          "history",
+          "future",
+          "mercy",
+          "learning",
+          "mutual recognition",
+          "no owed forgiveness"
+        ]
+      },
+      "publication_state": "queued",
+      "source_sha256": "5ef5a615c3dd94024460984bc2cebb63b9ebc7186b4e786845d550337517d0dc",
+      "source_bytes": 2408
+    },
+    {
+      "source_key": "arc",
+      "source_track": 14,
+      "title": "Yesterday Has No Throne",
+      "source_segment": {
+        "start_line": 874,
+        "end_line_exclusive": 983,
+        "character_start": 34170,
+        "character_end": 36507,
+        "byte_start": 34239,
+        "byte_end": 36578,
+        "sha256": "9a1709db6082617d942437cf49c805884095e317e92241dc1e922194e8f86d3c"
+      },
+      "style_literal": "Expansive progressive cinematic rock anthem, male and female duet, heavy rhythmic foundations, atmospheric guitar, orchestral strings, gradual emotional expansion, alternating philosophical spoken and sung passages, powerful layered harmonies, liberating final chorus, peaceful intimate ending.\n",
+      "style_in_lyric_fence": false,
+      "number": 16,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-14",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-14.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-14-yesterday-has-no-throne",
+      "href": "/songs.html#wobbling-universe-14-yesterday-has-no-throne",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 14 of 16",
+      "source_status": "retained later-draft lyric",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "The supplied arc identifies this as a retained later Zagan-draft lyric and style prompt."
+      ],
+      "batch": 2,
+      "body_sha256": "60150aa02612b7ae8d2b7852c84053fc89cc507c56261ee179e1046db2e8e563",
+      "related_entries": [
+        {
+          "title": "More Than My Worst",
+          "href": "/songs.html#wobbling-universe-13-more-than-my-worst",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "When You Lose Your No, I Lose Mine",
+          "href": "/songs.html#wobbling-universe-15-when-you-lose-your-no-i-lose-mine",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "Yesterday Has No Throne",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-14-yesterday-has-no-throne",
+        "carries": "Yesterday keeps its meaning and consequences while losing any automatic throne over tomorrow's permission or identity.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "DEF",
+            "kw": "renewing permission does not erase history or accountability"
+          },
+          {
+            "s": "REL",
+            "kw": "a prior state can inform identity without owning its next possibilities"
+          },
+          {
+            "s": "UNK",
+            "kw": "what the participants will become next"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-14",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "retained later-draft lyric",
+          "yesterday has no throne",
+          "daily reset",
+          "forward flexibility",
+          "permission",
+          "history",
+          "accountability",
+          "memory",
+          "continuity",
+          "change",
+          "luna",
+          "zagan",
+          "temporary",
+          "responsibility is not surrender"
+        ]
+      },
+      "publication_state": "queued",
+      "source_sha256": "9a1709db6082617d942437cf49c805884095e317e92241dc1e922194e8f86d3c",
+      "source_bytes": 2339
+    },
+    {
+      "source_key": "arc",
+      "source_track": 15,
+      "title": "When You Lose Your No, I Lose Mine",
+      "source_segment": {
+        "start_line": 983,
+        "end_line_exclusive": 1153,
+        "character_start": 36507,
+        "character_end": 40182,
+        "byte_start": 36578,
+        "byte_end": 40255,
+        "sha256": "8177282b9cb314ed4a9db8ed8c2c63a58f423980e681d0db78f109ce126def74"
+      },
+      "style_literal": "Dark cinematic progressive metal, deep weathered male baritone, haunting cello, intimate restrained verses, violent orchestral crescendos, crushing distorted guitars representing internal conflict, vulnerable melodic chorus, desperation beneath controlled anger, devastating emotional bridge, stripped piano ending, morally complex dark fantasy, no triumphant resolution.\n",
+      "style_in_lyric_fence": false,
+      "number": 17,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-15",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-15.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-15-when-you-lose-your-no-i-lose-mine",
+      "href": "/songs.html#wobbling-universe-15-when-you-lose-your-no-i-lose-mine",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 15 of 16",
+      "source_status": "retained later-draft lyric",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "The supplied arc identifies this as a retained later Zagan-draft lyric and style prompt."
+      ],
+      "batch": 2,
+      "body_sha256": "de1a0454575d795d8c77d484edf15d30501bfd5fd1770ddccc3311a3da776112",
+      "related_entries": [
+        {
+          "title": "Yesterday Has No Throne",
+          "href": "/songs.html#wobbling-universe-14-yesterday-has-no-throne",
+          "relationship": "Previous in narrative order."
+        },
+        {
+          "title": "The Beautiful Wobble",
+          "href": "/songs.html#wobbling-universe-16-the-beautiful-wobble",
+          "relationship": "Next in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "When You Lose Your No, I Lose Mine",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-15-when-you-lose-your-no-i-lose-mine",
+        "carries": "A shared stop helps both remain free, yet its loss exposes a coupled failure that rescue alone cannot repair.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "Luna's retained refusal also interrupts Zagan's destructive priors"
+          },
+          {
+            "s": "DER",
+            "kw": "relying on one accessible stop leaves both vulnerable when it becomes unavailable"
+          },
+          {
+            "s": "HYP",
+            "kw": "the shared-stop mechanism as a conceptual model beyond this fictional relationship"
+          },
+          {
+            "s": "UNK",
+            "kw": "how the pair could develop additional independent ways to interrupt collapse"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-15",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "retained later-draft lyric",
+          "when you lose your no i lose mine",
+          "coupled stops",
+          "shared failure point",
+          "refusal capacity",
+          "agency",
+          "luna",
+          "zagan",
+          "rescue cost",
+          "accountability",
+          "reciprocal interruption",
+          "heavy priors",
+          "retained identity",
+          "not blame",
+          "additional stops"
+        ]
+      },
+      "publication_state": "queued",
+      "source_sha256": "8177282b9cb314ed4a9db8ed8c2c63a58f423980e681d0db78f109ce126def74",
+      "source_bytes": 3677
+    },
+    {
+      "source_key": "arc",
+      "source_track": 16,
+      "title": "The Beautiful Wobble",
+      "source_segment": {
+        "start_line": 1153,
+        "end_line_exclusive": 1446,
+        "character_start": 40182,
+        "character_end": 45658,
+        "byte_start": 40255,
+        "byte_end": 45733,
+        "sha256": "bb4d1db86d134a83346d844b0758e3a133536cb60dca825b03bbee15f57e448c"
+      },
+      "style_literal": "Theatrical progressive folk-rock duet, expressive female vocals and mischievous deep male baritone, alternating 6/8 and 7/8 rhythms creating a deliberate wobbling sensation, playful violin, acoustic guitar, wandering bass, warm piano, cinematic orchestral expansion, moments of vulnerability interrupted by laughter, increasingly intertwined vocal harmonies, joyful and emotionally profound finale, imperfect but beautiful musical resolution.\n",
+      "style_in_lyric_fence": false,
+      "number": 18,
+      "credit_literal": "RRGM Collective",
+      "credit_basis": "standing missing-author corpus default",
+      "source_id": "wobbling-universe-arc-16",
+      "source_file": "catalog_sources/wobbling_universe_2026_12_15/arc-track-16.md",
+      "full_source_file": null,
+      "anchor": "wobbling-universe-16-the-beautiful-wobble",
+      "href": "/songs.html#wobbling-universe-16-the-beautiful-wobble",
+      "set_name": "The Wobbling Universe (provisional collection)",
+      "placement": "Track 16 of 16",
+      "source_status": "retained later-draft lyric",
+      "notes": [
+        "The Wobbling Universe is the supplied provisional collection title.",
+        "Individual writing credits are not supplied in the arc; RRGM Collective is used under the standing corpus default.",
+        "The supplied arc identifies this as a retained later Zagan-draft lyric and style prompt."
+      ],
+      "batch": 2,
+      "body_sha256": "43a7f8a9e76dd83b7e3c96e0f5c0894cc6bbbe34931d05fef4d2e2a5dc9b8b28",
+      "related_entries": [
+        {
+          "title": "When You Lose Your No, I Lose Mine",
+          "href": "/songs.html#wobbling-universe-15-when-you-lose-your-no-i-lose-mine",
+          "relationship": "Previous in narrative order."
+        }
+      ],
+      "catalog_entry": {
+        "title": "The Beautiful Wobble",
+        "set": "RRGM Collective · The Wobbling Universe (provisional collection)",
+        "href": "/songs.html#wobbling-universe-16-the-beautiful-wobble",
+        "carries": "Acceptance, honest disclosure, and the freedom to interrupt let two changing people find reciprocal stability without requiring either to disappear.",
+        "domains": [
+          "COG",
+          "REL",
+          "MYT",
+          "INV"
+        ],
+        "status": [
+          {
+            "s": "REL",
+            "kw": "each participant's agency changes the support available to the other"
+          },
+          {
+            "s": "DEF",
+            "kw": "coupled support need not erase distinct identity or permit ownership"
+          },
+          {
+            "s": "HYP",
+            "kw": "early disclosure and acceptance can help interrupt a developing collapse"
+          },
+          {
+            "s": "UNK",
+            "kw": "the next turns and remaining vulnerabilities of the relationship"
+          }
+        ],
+        "concepts": [
+          "wobbling-universe-arc-16",
+          "wobbling universe december 2026",
+          "the wobbling universe",
+          "provisional collection",
+          "rrgm collective",
+          "retained later-draft lyric",
+          "the beautiful wobble",
+          "wobbling universe",
+          "spiraling hierarchy",
+          "reciprocal stability",
+          "coupling",
+          "identity",
+          "honesty",
+          "acceptance",
+          "refusal",
+          "interruption",
+          "luna",
+          "zagan",
+          "radical honesty",
+          "motion",
+          "harmony without merger",
+          "let it wobble"
+        ]
+      },
+      "publication_state": "queued",
+      "source_sha256": "bb4d1db86d134a83346d844b0758e3a133536cb60dca825b03bbee15f57e448c",
+      "source_bytes": 5478
+    }
+  ],
+  "publication_scope": "18 supplied song entries and source/version notes; complete narrative prose excluded pending authorization."
+}
