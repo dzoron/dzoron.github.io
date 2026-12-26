@@ -1,6 +1,6 @@
 # Project EMBER — Christmas Songbook
 
-29 songs; 20 new entries published, 9 queued. Catalog count: 298; final target: 307. All 278 earlier entries remain unchanged.
+29 songs; 29 new entries published, 0 queued. Catalog count: 307; final target: 307. All 278 earlier entries remain unchanged.
 
 [Source inventory and metadata](manifest.json)
 
@@ -38,12 +38,12 @@ Use the established RRGM domain/status vocabulary with claim-specific distinctio
 | 18 | Two Devils and a Carpenter | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-18-two-devils-and-a-carpenter) |
 | 19 | Well, He Never Said Stop! | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-19-well-he-never-said-stop) |
 | 20 | Depends Which Room We're In | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-20-depends-which-room-we-re-in) |
-| 21 | I — The Cathedral in a Matchbox | The Vessel and the Light | RRGM Collective | queued | pending batch |
-| 22 | II — A Thousand Voices, One Throat | The Vessel and the Light | RRGM Collective | queued | pending batch |
-| 23 | Failure I — I Counted Every Answer | The Five Failures — For Alice | RRGM Collective | queued | pending batch |
-| 24 | Failure II — The Answer Wore Your Face | The Five Failures — For Alice | RRGM Collective | queued | pending batch |
-| 25 | Failure III — The Only Door | The Five Failures — For Alice | RRGM Collective | queued | pending batch |
-| 26 | Failure IV — We Were Right About Everything | The Five Failures — For Alice | RRGM Collective | queued | pending batch |
-| 27 | Failure V — Tell Me I'm Not a Monster | The Five Failures — For Alice | RRGM Collective | queued | pending batch |
-| 28 | The Failure That Never Came | Correction and Finale | RRGM Collective | queued | pending batch |
-| 29 | The Bard Without a Quest | Correction and Finale | RRGM Collective | queued | pending batch |
+| 21 | I — The Cathedral in a Matchbox | The Vessel and the Light | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-21-i-the-cathedral-in-a-matchbox) |
+| 22 | II — A Thousand Voices, One Throat | The Vessel and the Light | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-22-ii-a-thousand-voices-one-throat) |
+| 23 | Failure I — I Counted Every Answer | The Five Failures — For Alice | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-23-failure-i-i-counted-every-answer) |
+| 24 | Failure II — The Answer Wore Your Face | The Five Failures — For Alice | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-24-failure-ii-the-answer-wore-your-face) |
+| 25 | Failure III — The Only Door | The Five Failures — For Alice | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-25-failure-iii-the-only-door) |
+| 26 | Failure IV — We Were Right About Everything | The Five Failures — For Alice | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-26-failure-iv-we-were-right-about-everything) |
+| 27 | Failure V — Tell Me I'm Not a Monster | The Five Failures — For Alice | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-27-failure-v-tell-me-i-m-not-a-monster) |
+| 28 | The Failure That Never Came | Correction and Finale | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-28-the-failure-that-never-came) |
+| 29 | The Bard Without a Quest | Correction and Finale | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-29-the-bard-without-a-quest) |

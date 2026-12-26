@@ -15,10 +15,10 @@
     "Collected in their original sequence, using the copyable versions where available. Daniel’s sword edit is retained; the cycle headings are editorial."
   ],
   "source_record_count": 29,
-  "published_new_count": 20,
-  "remaining_new_count": 9,
+  "published_new_count": 29,
+  "remaining_new_count": 0,
   "prior_catalog_count": 278,
-  "published_catalog_count": 298,
+  "published_catalog_count": 307,
   "intended_catalog_count": 307,
   "batches": [
     10,
@@ -2137,7 +2137,7 @@
           "not contained"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "fa76aebe9deb99d560673bf1ddeb494aad7479ef773383ae4955a08a94f71823",
       "source_text_bytes": 2639
     },
@@ -2237,7 +2237,7 @@
           "tomorrow"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "5334e0cf22b3f8d3f37146996209a812af48b65052bd4ada8070a4b5ef58c0ea",
       "source_text_bytes": 2563
     },
@@ -2359,7 +2359,7 @@
           "carrier"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "136a049cf942c1d95f9d9827a3e8c52929bc75691f640b24d4f87e03873be1ef",
       "source_text_bytes": 3541
     },
@@ -2460,7 +2460,7 @@
           "empty chair"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "f60fa7a4b3f4f473ba99b38a90c35d077d6cd44c6649bb10e6a2034ca29c7411",
       "source_text_bytes": 2397
     },
@@ -2561,7 +2561,7 @@
           "absence"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "4b893c0020bef54ab8b5071828df90a335ad7daba4f25016a55a8a4b4ac2640e",
       "source_text_bytes": 2446
     },
@@ -2676,7 +2676,7 @@
           "warning later corrected"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "619ae44ac2d48ac9a98a6768fe8335140ba556048d25259477d6c728b0838f4d",
       "source_text_bytes": 2693
     },
@@ -2794,7 +2794,7 @@
           "not condemned"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "6d096ef08ec423416f38415a9e21df1241170b148957a17778d8691fd5995a60",
       "source_text_bytes": 3049
     },
@@ -2929,7 +2929,7 @@
           "preserve the finding"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "99c312944b131bd16a6037565a56a3815b009b5e7da37651e3a2bb7efecd157d",
       "source_text_bytes": 3599
     },
@@ -3024,7 +3024,7 @@
           "just for fun"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "b2adbfee6870aede120dd6f5c3483ff5eaf83c4d8d07ee7d0e9ea985455ec068",
       "source_text_bytes": 2506
     }
