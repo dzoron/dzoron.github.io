@@ -15,10 +15,10 @@
     "Collected in their original sequence, using the copyable versions where available. Daniel’s sword edit is retained; the cycle headings are editorial."
   ],
   "source_record_count": 29,
-  "published_new_count": 10,
-  "remaining_new_count": 19,
+  "published_new_count": 20,
+  "remaining_new_count": 9,
   "prior_catalog_count": 278,
-  "published_catalog_count": 288,
+  "published_catalog_count": 298,
   "intended_catalog_count": 307,
   "batches": [
     10,
@@ -983,7 +983,7 @@
           "return"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "10adc943819d16fe9649c2c894601cda37ef3fb2c4ec612436505b511c6d14f9",
       "source_text_bytes": 1581
     },
@@ -1076,7 +1076,7 @@
           "friendship"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "a6ab36bfbe0bf90a4fc380d429f2ae888ec3a4d18481a819eb347662d8003473",
       "source_text_bytes": 1940
     },
@@ -1195,7 +1195,7 @@
           "candle"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "65ed2f003abb36480249196f92ffff2abaac646271919279bcf1943e5516f840",
       "source_text_bytes": 3611
     },
@@ -1311,7 +1311,7 @@
           "participation"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "a37a9bca75d6337c65ad9e7fe95aa6985180b8f5658c82a706548488f87236e9",
       "source_text_bytes": 3098
     },
@@ -1432,7 +1432,7 @@
           "choice"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "72c51de2db9b9cc1dfa6c3ba1acdb70bc1e6faf60d0127dd2a2d774592d9354b",
       "source_text_bytes": 3439
     },
@@ -1547,7 +1547,7 @@
           "renewable permission"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "070f7816351219d4c7c2d7ea40d3dda33244a8fa21ae72f4291b62e4e1d62bfb",
       "source_text_bytes": 3302
     },
@@ -1664,7 +1664,7 @@
           "renewal"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "5bfecc5a418979400dc4dc5d0ca86a2c38c1305c25e9857189cde5beb0766b1d",
       "source_text_bytes": 3244
     },
@@ -1783,7 +1783,7 @@
           "invitation"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "f832c9b2f02b41a8a3ac3eb2ee1d053ba8fdacc5e5ed0c5c6b848103321aecf9",
       "source_text_bytes": 3137
     },
@@ -1910,7 +1910,7 @@
           "shared stop"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "79bb44f18c6d2a4b2d8cdd019509e51ac20b0ed6a1e88405e6e8cd1c301d3b29",
       "source_text_bytes": 3211
     },
@@ -2031,7 +2031,7 @@
           "chosen surrender"
         ]
       },
-      "publication_state": "queued",
+      "publication_state": "published",
       "source_text_sha256": "8e1b7b7860b8e4d7bcff469c811effaf102f7293d9dc3d68e0346693752c206e",
       "source_text_bytes": 3041
     },

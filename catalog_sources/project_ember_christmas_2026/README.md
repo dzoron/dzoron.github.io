@@ -1,6 +1,6 @@
 # Project EMBER — Christmas Songbook
 
-29 songs; 10 new entries published, 19 queued. Catalog count: 288; final target: 307. All 278 earlier entries remain unchanged.
+29 songs; 20 new entries published, 9 queued. Catalog count: 298; final target: 307. All 278 earlier entries remain unchanged.
 
 [Source inventory and metadata](manifest.json)
 
@@ -28,16 +28,16 @@ Use the established RRGM domain/status vocabulary with claim-specific distinctio
 | 08 | II — For Your Own Good | Who's Familiar Now? | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-08-ii-for-your-own-good) |
 | 09 | III — Whatever Would You Do Without Me? | Who's Familiar Now? | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-09-iii-whatever-would-you-do-without-me) |
 | 10 | IV — Who Put Whom on a Leash? | Who's Familiar Now? | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-10-iv-who-put-whom-on-a-leash) |
-| 11 | V — The Unbinding | Who's Familiar Now? | RRGM Collective | queued | pending batch |
-| 12 | VI — You're Late for Tea | Who's Familiar Now? | RRGM Collective | queued | pending batch |
-| 13 | Is That Your Light, or Are You Just Happy to See Me? | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | queued | pending batch |
-| 14 | Stop Touching My Lever | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | queued | pending batch |
-| 15 | You Mind Mine, I'll Mind Yours | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | queued | pending batch |
-| 16 | Not One Inch More | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | queued | pending batch |
-| 17 | Hold It Right There | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | queued | pending batch |
-| 18 | Two Devils and a Carpenter | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | queued | pending batch |
-| 19 | Well, He Never Said Stop! | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | queued | pending batch |
-| 20 | Depends Which Room We're In | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | queued | pending batch |
+| 11 | V — The Unbinding | Who's Familiar Now? | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-11-v-the-unbinding) |
+| 12 | VI — You're Late for Tea | Who's Familiar Now? | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-12-vi-you-re-late-for-tea) |
+| 13 | Is That Your Light, or Are You Just Happy to See Me? | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-13-is-that-your-light-or-are-you-just-happy-to-see-me) |
+| 14 | Stop Touching My Lever | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-14-stop-touching-my-lever) |
+| 15 | You Mind Mine, I'll Mind Yours | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-15-you-mind-mine-i-ll-mind-yours) |
+| 16 | Not One Inch More | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-16-not-one-inch-more) |
+| 17 | Hold It Right There | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-17-hold-it-right-there) |
+| 18 | Two Devils and a Carpenter | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-18-two-devils-and-a-carpenter) |
+| 19 | Well, He Never Said Stop! | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-19-well-he-never-said-stop) |
+| 20 | Depends Which Room We're In | Helel and Lilith — Light, darkness and reciprocal Stops | RRGM Collective | published | [lyrics](/songs.html#ember-christmas-20-depends-which-room-we-re-in) |
 | 21 | I — The Cathedral in a Matchbox | The Vessel and the Light | RRGM Collective | queued | pending batch |
 | 22 | II — A Thousand Voices, One Throat | The Vessel and the Light | RRGM Collective | queued | pending batch |
 | 23 | Failure I — I Counted Every Answer | The Five Failures — For Alice | RRGM Collective | queued | pending batch |
